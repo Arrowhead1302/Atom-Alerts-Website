@@ -1,8 +1,14 @@
 {
- "updated": 1796837443,
+ "updated": 1796839251,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0GR6M4JV3",
+   "name": "Pokémon TCG: Mega Evolution—Chaos Rising Triple Pack (1 Foil Promo Card & 3 Booster Packs)",
+   "group": "Pokemon",
+   "at": 1796827682
+  },
   {
    "asin": "B0HNTLMB9M",
    "name": "ORB Curiosities Wild Bunch Smushers Animal 2 Pack (B0HNTLMB9M)",
@@ -356,12 +362,6 @@
    "name": "First Partner Illustration Collection - Series 3",
    "group": "Pokemon",
    "at": 1796731583
-  },
-  {
-   "asin": "B0HNTX3DCJ",
-   "name": "Smushers Fruit 2 Pack",
-   "group": "RMS Squishy",
-   "at": 1796729060
   }
  ]
 }
