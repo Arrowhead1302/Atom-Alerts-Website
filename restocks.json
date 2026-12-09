@@ -1,8 +1,14 @@
 {
- "updated": 1796832143,
+ "updated": 1796835632,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0DVZRP9MR",
+   "name": "NeeDoh Good Vibes Only",
+   "group": "needoh",
+   "at": 1796824820
+  },
   {
    "asin": "B0G3GKNMKP",
    "name": "NeeDoh Wild Cats Fuzz Ball",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Teenie Fuzz Ball 4 Pack",
    "group": "needoh",
    "at": 1796727808
-  },
-  {
-   "asin": "B0G3CV6Z9D",
-   "name": "Ascended Heroes Booster Bundle",
-   "group": "Pokemon",
-   "at": 1796722266
   }
  ]
 }
