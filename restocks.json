@@ -1,8 +1,26 @@
 {
- "updated": 1796841060,
+ "updated": 1796842867,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0D9ZP62TR",
+   "name": "NeeDoh Nice Berg",
+   "group": "needoh",
+   "at": 1796832051
+  },
+  {
+   "asin": "B0HNTP8CQF",
+   "name": "ORB Curiosities Juicy Crew Smushers Fruit 2 Pack (B0HNTP8CQF)",
+   "group": "RMS Squishy",
+   "at": 1796832015
+  },
+  {
+   "asin": "B0DV4BFJBY",
+   "name": "NeeDoh Nice Cube Glow (Assorted)",
+   "group": "needoh",
+   "at": 1796830806
+  },
   {
    "asin": "B0H72DC5YT",
    "name": "NeeDoh Blue Green",
@@ -344,24 +362,6 @@
    "name": "NeeDoh Gummy Bear (Assorted)",
    "group": "needoh",
    "at": 1796736406
-  },
-  {
-   "asin": "B0G3GMXY8V",
-   "name": "NeeDoh Squeezza",
-   "group": "needoh",
-   "at": 1796735283
-  },
-  {
-   "asin": "B0HNTYJ9QW",
-   "name": "ORB Curiosities Juicy Crew Smushers Fruit 2 Pack (B0HNTYJ9QW)",
-   "group": "RMS Squishy",
-   "at": 1796735268
-  },
-  {
-   "asin": "B0H728GKDS",
-   "name": "NeeDoh Pink Purple",
-   "group": "needoh",
-   "at": 1796734780
   }
  ]
 }
