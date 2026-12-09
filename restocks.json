@@ -1,8 +1,20 @@
 {
- "updated": 1796785103,
+ "updated": 1796786907,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0HNTLMB9M",
+   "name": "ORB Curiosities Wild Bunch Smushers Animal 2 Pack (B0HNTLMB9M)",
+   "group": "RMS Squishy",
+   "at": 1796775614
+  },
+  {
+   "asin": "B0G3GF7FK2",
+   "name": "NeeDoh Teenie Fuzz Ball 4 Pack",
+   "group": "needoh",
+   "at": 1796775033
+  },
   {
    "asin": "B0HNTX3DCJ",
    "name": "Smushers Fruit 2 Pack",
@@ -350,18 +362,6 @@
    "name": "NeeDoh Color Change",
    "group": "needoh",
    "at": 1796680512
-  },
-  {
-   "asin": "B0H2JVZYZZ",
-   "name": "First Partner Illustration Collection - Series 3",
-   "group": "Pokemon",
-   "at": 1796677358
-  },
-  {
-   "asin": "B0D9ZVQKTN",
-   "name": "NeeDoh Sugar Skull Cool Cats",
-   "group": "needoh",
-   "at": 1796677282
   }
  ]
 }
