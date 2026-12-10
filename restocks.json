@@ -1,8 +1,14 @@
 {
- "updated": 1796871120,
+ "updated": 1796874605,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0GHN2RCNT",
+   "name": "Clickeez Series 3 2 Pack (B0GHN2RCNT)",
+   "group": "Clickeez",
+   "at": 1796863791
+  },
   {
    "asin": "B0HNTS47G6",
    "name": "ORB Curiosities Wild Bunch Smushers Animal 2 Pack (B0HNTS47G6)",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Good Vibes Only",
    "group": "needoh",
    "at": 1796766174
-  },
-  {
-   "asin": "B0B2HN96TZ",
-   "name": "NeeDoh Gummy Bear (Assorted)",
-   "group": "needoh",
-   "at": 1796758290
   }
  ]
 }
