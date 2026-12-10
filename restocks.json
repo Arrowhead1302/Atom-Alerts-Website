@@ -1,8 +1,14 @@
 {
- "updated": 1796860055,
+ "updated": 1796861859,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0G3GF7FK2",
+   "name": "NeeDoh Teenie Fuzz Ball 4 Pack",
+   "group": "needoh",
+   "at": 1796850818
+  },
   {
    "asin": "B0B2HN96TZ",
    "name": "NeeDoh Gummy Bear (Assorted)",
@@ -354,12 +360,6 @@
   {
    "asin": "B0BQZFFZJZ",
    "name": "Needoh Panic Pete",
-   "group": "needoh",
-   "at": 1796752046
-  },
-  {
-   "asin": "B0DV4BFJBY",
-   "name": "NeeDoh Nice Cube Glow (Assorted)",
    "group": "needoh",
    "at": 1796752046
   }
