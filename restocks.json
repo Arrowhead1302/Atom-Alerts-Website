@@ -1,8 +1,14 @@
 {
- "updated": 1796988450,
+ "updated": 1796991695,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0HBKCPQYJ",
+   "name": "Smushers Slow Rising Squishy Faces 2 Pack (B0HBKCPQYJ)",
+   "group": "RMS Squishy",
+   "at": 1796980815
+  },
   {
    "asin": "B0G78HDPPR",
    "name": "Pokémon TCG: Mega Evolution—Ascended Heroes Mega Meganium/Emboar/Feraligatr ex Box",
@@ -356,12 +362,6 @@
    "name": "Smushers Fruit 2 Pack",
    "group": "RMS Squishy",
    "at": 1796857514
-  },
-  {
-   "asin": "B0GNM6L12X",
-   "name": "NeeDoh NeeDohween Baby Boos",
-   "group": "needoh",
-   "at": 1796855782
   }
  ]
 }
