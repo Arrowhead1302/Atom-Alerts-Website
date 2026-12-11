@@ -1,8 +1,14 @@
 {
- "updated": 1796947469,
+ "updated": 1796949274,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0H2JVZYZZ",
+   "name": "First Partner Illustration Collection - Series 3",
+   "group": "Pokemon",
+   "at": 1796937076
+  },
   {
    "asin": "B0HBKCPQYJ",
    "name": "Smushers Slow Rising Squishy Faces 2 Pack (B0HBKCPQYJ)",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Nice Cube - Pack of 1",
    "group": "needoh",
    "at": 1796828710
-  },
-  {
-   "asin": "B0HNTX3DCJ",
-   "name": "Smushers Fruit 2 Pack",
-   "group": "RMS Squishy",
-   "at": 1796828477
   }
  ]
 }
