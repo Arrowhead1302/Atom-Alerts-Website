@@ -1,8 +1,14 @@
 {
- "updated": 1797114148,
+ "updated": 1797119672,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0HH8WK4M9",
+   "name": "Smushers Slow Rising Squishy Faces 2 Pack (B0HH8WK4M9)",
+   "group": "RMS Squishy",
+   "at": 1797108806
+  },
   {
    "asin": "B0BQZFFZJZ",
    "name": "Needoh Panic Pete",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Color Change",
    "group": "needoh",
    "at": 1796981557
-  },
-  {
-   "asin": "B0H72DC5YT",
-   "name": "NeeDoh Blue Green",
-   "group": "needoh",
-   "at": 1796980964
   }
  ]
 }
