@@ -1,8 +1,14 @@
 {
- "updated": 1797106932,
+ "updated": 1797108736,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0DXRKN7KY",
+   "name": "NeeDoh Teenie 10-Pack",
+   "group": "needoh",
+   "at": 1797096678
+  },
   {
    "asin": "B0HNTX3DCJ",
    "name": "Smushers Fruit 2 Pack",
@@ -356,12 +362,6 @@
    "name": "ORB Curiosities Wild Bunch Smushers Animal 2 Pack (B0HNTLMB9M)",
    "group": "RMS Squishy",
    "at": 1796974737
-  },
-  {
-   "asin": "B0HNTX3DCJ",
-   "name": "Smushers Fruit 2 Pack",
-   "group": "RMS Squishy",
-   "at": 1796971882
   }
  ]
 }
