@@ -1,8 +1,20 @@
 {
- "updated": 1797125080,
+ "updated": 1797127963,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0HNTX3DCJ",
+   "name": "Smushers Fruit 2 Pack",
+   "group": "RMS Squishy",
+   "at": 1797117163
+  },
+  {
+   "asin": "B0GJCTYLC6",
+   "name": "Candy Swirl Nice Cube",
+   "group": "needoh",
+   "at": 1797117072
+  },
   {
    "asin": "B0HNTP8CQF",
    "name": "ORB Curiosities Juicy Crew Smushers Fruit 2 Pack (B0HNTP8CQF)",
@@ -350,18 +362,6 @@
    "name": "Smushers Fruit 2 Pack",
    "group": "RMS Squishy",
    "at": 1796994812
-  },
-  {
-   "asin": "B0HNTYJ9QW",
-   "name": "ORB Curiosities Juicy Crew Smushers Fruit 2 Pack (B0HNTYJ9QW)",
-   "group": "RMS Squishy",
-   "at": 1796984159
-  },
-  {
-   "asin": "B0H728GKDS",
-   "name": "NeeDoh Pink Purple",
-   "group": "needoh",
-   "at": 1796983756
   }
  ]
 }
