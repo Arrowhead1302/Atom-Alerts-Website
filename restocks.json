@@ -1,8 +1,14 @@
 {
- "updated": 1797214043,
+ "updated": 1797217504,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0DV4BFJBY",
+   "name": "NeeDoh Nice Cube Glow (Assorted)",
+   "group": "needoh",
+   "at": 1797206618
+  },
   {
    "asin": "B07XLDRB2S",
    "name": "NeeDoh Color Change",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Teenie Funky Pups 3pk",
    "group": "needoh",
    "at": 1797069053
-  },
-  {
-   "asin": "B076FGVCRH",
-   "name": "NeeDoh Multi Color",
-   "group": "needoh",
-   "at": 1797068247
   }
  ]
 }
