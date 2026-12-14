@@ -1,8 +1,14 @@
 {
- "updated": 1797236140,
+ "updated": 1797239744,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0H728GKDS",
+   "name": "NeeDoh Pink Purple",
+   "group": "needoh",
+   "at": 1797228868
+  },
   {
    "asin": "B0C6X7XSZC",
    "name": "NeeDoh Teenie Funky Pups 3pk",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Multi Color",
    "group": "needoh",
    "at": 1797093493
-  },
-  {
-   "asin": "B0H728GKDS",
-   "name": "NeeDoh Pink Purple",
-   "group": "needoh",
-   "at": 1797091755
   }
  ]
 }
