@@ -1,8 +1,14 @@
 {
- "updated": 1797251641,
+ "updated": 1797254525,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0G3CV6Z9D",
+   "name": "Ascended Heroes Booster Bundle",
+   "group": "Pokemon",
+   "at": 1797243623
+  },
   {
    "asin": "B07XLDRB2S",
    "name": "NeeDoh Color Change",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Nice Cube - Pack of 1",
    "group": "needoh",
    "at": 1797099965
-  },
-  {
-   "asin": "B0C6X7XSZC",
-   "name": "NeeDoh Teenie Funky Pups 3pk",
-   "group": "needoh",
-   "at": 1797099258
   }
  ]
 }
