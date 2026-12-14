@@ -1,8 +1,14 @@
 {
- "updated": 1797241548,
+ "updated": 1797247552,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0HBKCPQYJ",
+   "name": "Smushers Slow Rising Squishy Faces 2 Pack (B0HBKCPQYJ)",
+   "group": "RMS Squishy",
+   "at": 1797236658
+  },
   {
    "asin": "B0H72DC5YT",
    "name": "NeeDoh Blue Green",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Teenie 10-Pack",
    "group": "needoh",
    "at": 1797096678
-  },
-  {
-   "asin": "B0HNTX3DCJ",
-   "name": "Smushers Fruit 2 Pack",
-   "group": "RMS Squishy",
-   "at": 1797095463
   }
  ]
 }
