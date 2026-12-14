@@ -1,8 +1,14 @@
 {
- "updated": 1797208635,
+ "updated": 1797210679,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0G3CV6Z9D",
+   "name": "Ascended Heroes Booster Bundle",
+   "group": "Pokemon",
+   "at": 1797199766
+  },
   {
    "asin": "B0BQZFFZJZ",
    "name": "Needoh Panic Pete",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Gummy Bear (Assorted)",
    "group": "needoh",
    "at": 1797068000
-  },
-  {
-   "asin": "B07XLDRB2S",
-   "name": "NeeDoh Color Change",
-   "group": "needoh",
-   "at": 1797064698
   }
  ]
 }
