@@ -1,8 +1,14 @@
 {
- "updated": 1797350730,
+ "updated": 1797352534,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0B4HVVN8B",
+   "name": "NeeDoh Funky Pups",
+   "group": "needoh",
+   "at": 1797340821
+  },
   {
    "asin": "B0DTY5228W",
    "name": "Charizard ex Special Collection",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Sugar Skull Cool Cats",
    "group": "needoh",
    "at": 1797209000
-  },
-  {
-   "asin": "B0HNTX3DCJ",
-   "name": "Smushers Fruit 2 Pack",
-   "group": "RMS Squishy",
-   "at": 1797206910
   }
  ]
 }
