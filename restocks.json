@@ -1,8 +1,14 @@
 {
- "updated": 1797334625,
+ "updated": 1797336549,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0BQZDQN6Q",
+   "name": "NeeDoh Super Cool Cat",
+   "group": "needoh",
+   "at": 1797325708
+  },
   {
    "asin": "B0F95K9CN6",
    "name": "NeeDoh Teenie Fuzz Ball 3pk",
@@ -356,12 +362,6 @@
    "name": "Smushers Slow Rising Squishy Faces 2 Pack (B0HBKCPQYJ)",
    "group": "RMS Squishy",
    "at": 1797190210
-  },
-  {
-   "asin": "B0DR3H6G51",
-   "name": "NeeDoh Fuzz Ball Wonder Waves",
-   "group": "needoh",
-   "at": 1797184902
   }
  ]
 }
