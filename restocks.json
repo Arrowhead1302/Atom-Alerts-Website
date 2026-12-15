@@ -1,8 +1,26 @@
 {
- "updated": 1797297533,
+ "updated": 1797299336,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0G3GCVSV7",
+   "name": "NeeDoh Hot Shot Teenie NeeDoh 4 Pack",
+   "group": "needoh",
+   "at": 1797288322
+  },
+  {
+   "asin": "B0G3CV6Z9D",
+   "name": "Ascended Heroes Booster Bundle",
+   "group": "Pokemon",
+   "at": 1797287975
+  },
+  {
+   "asin": "B0G3GF7FK2",
+   "name": "NeeDoh Teenie Fuzz Ball 4 Pack",
+   "group": "needoh",
+   "at": 1797287232
+  },
   {
    "asin": "B0B4HVVN8B",
    "name": "NeeDoh Funky Pups",
@@ -344,24 +362,6 @@
    "name": "NeeDoh Teenie Funky Pups 3pk",
    "group": "needoh",
    "at": 1797153872
-  },
-  {
-   "asin": "B0HH8WK4M9",
-   "name": "Smushers Slow Rising Squishy Faces 2 Pack (B0HH8WK4M9)",
-   "group": "RMS Squishy",
-   "at": 1797152379
-  },
-  {
-   "asin": "B0HNTYJ9QW",
-   "name": "ORB Curiosities Juicy Crew Smushers Fruit 2 Pack (B0HNTYJ9QW)",
-   "group": "RMS Squishy",
-   "at": 1797151865
-  },
-  {
-   "asin": "B0BQZFVJTB",
-   "name": "NeeDoh Nice Cube - Pack of 1",
-   "group": "needoh",
-   "at": 1797150319
   }
  ]
 }
