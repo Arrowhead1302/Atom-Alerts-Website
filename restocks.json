@@ -1,8 +1,20 @@
 {
- "updated": 1797460805,
+ "updated": 1797462609,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0B4HVVN8B",
+   "name": "NeeDoh Funky Pups",
+   "group": "needoh",
+   "at": 1797451245
+  },
+  {
+   "asin": "B0BQZFFZJZ",
+   "name": "Needoh Panic Pete",
+   "group": "needoh",
+   "at": 1797451126
+  },
   {
    "asin": "B0HBKBJ83Z",
    "name": "Smushers Slow Rising Squishy Faces 2 Pack (B0HBKBJ83Z)",
@@ -350,18 +362,6 @@
    "name": "Smushers Slow Rising Squishy Faces 2 Pack (B0HBKCPQYJ)",
    "group": "RMS Squishy",
    "at": 1797342139
-  },
-  {
-   "asin": "B0G3CV6Z9D",
-   "name": "Ascended Heroes Booster Bundle",
-   "group": "Pokemon",
-   "at": 1797341834
-  },
-  {
-   "asin": "B0B4HVVN8B",
-   "name": "NeeDoh Funky Pups",
-   "group": "needoh",
-   "at": 1797340821
   }
  ]
 }
