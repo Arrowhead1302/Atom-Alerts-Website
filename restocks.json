@@ -1,8 +1,14 @@
 {
- "updated": 1797455157,
+ "updated": 1797457921,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0GFGSS22C",
+   "name": "Clickeez Series 3 12-Pack",
+   "group": "Clickeez",
+   "at": 1797447075
+  },
   {
    "asin": "B0G3GL47H2",
    "name": "NeeDoh Teenie Swirl 4 Pack",
@@ -356,12 +362,6 @@
    "name": "Charizard ex Special Collection",
    "group": "Pokemon",
    "at": 1797339920
-  },
-  {
-   "asin": "B0D6D6TPQL",
-   "name": "NeeDoh Dream Drop (B0D6D6TPQL)",
-   "group": "needoh",
-   "at": 1797333643
   }
  ]
 }
