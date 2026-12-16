@@ -1,8 +1,14 @@
 {
- "updated": 1797451548,
+ "updated": 1797453353,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0HNTP8CQF",
+   "name": "ORB Curiosities Juicy Crew Smushers Fruit 2 Pack (B0HNTP8CQF)",
+   "group": "RMS Squishy",
+   "at": 1797442378
+  },
   {
    "asin": "B0D9ZP62TR",
    "name": "NeeDoh Nice Berg",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Nice Cube - Pack of 1",
    "group": "needoh",
    "at": 1797329126
-  },
-  {
-   "asin": "B0BQZDQN6Q",
-   "name": "NeeDoh Super Cool Cat",
-   "group": "needoh",
-   "at": 1797325708
   }
  ]
 }
