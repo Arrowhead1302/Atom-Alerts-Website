@@ -1,8 +1,14 @@
 {
- "updated": 1797414798,
+ "updated": 1797416602,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0C6WZW8RQ",
+   "name": "NeeDoh Ripples Super",
+   "group": "needoh",
+   "at": 1797405093
+  },
   {
    "asin": "B0DV4BFJBY",
    "name": "NeeDoh Nice Cube Glow (Assorted)",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Nice Cube Glow (Assorted)",
    "group": "needoh",
    "at": 1797284248
-  },
-  {
-   "asin": "B0BQZFVJTB",
-   "name": "NeeDoh Nice Cube - Pack of 1",
-   "group": "needoh",
-   "at": 1797282330
   }
  ]
 }
