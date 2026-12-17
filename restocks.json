@@ -1,8 +1,14 @@
 {
- "updated": 1797469101,
+ "updated": 1797470904,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0H728GKDS",
+   "name": "NeeDoh Pink Purple",
+   "group": "needoh",
+   "at": 1797458492
+  },
   {
    "asin": "B0DV4BFJBY",
    "name": "NeeDoh Nice Cube Glow (Assorted)",
@@ -356,12 +362,6 @@
    "name": "ORB Curiosities Juicy Crew Smushers Fruit 2 Pack (B0HNTP8CQF)",
    "group": "RMS Squishy",
    "at": 1797353640
-  },
-  {
-   "asin": "B0GD9N7J9F",
-   "name": "Clickeez Series 3 12 Pack (B0GD9N7J9F)",
-   "group": "Clickeez",
-   "at": 1797350376
   }
  ]
 }
