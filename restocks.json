@@ -1,8 +1,14 @@
 {
- "updated": 1797530417,
+ "updated": 1797535701,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0B2HN96TZ",
+   "name": "NeeDoh Gummy Bear (Assorted)",
+   "group": "needoh",
+   "at": 1797524792
+  },
   {
    "asin": "B0HH8WK4M9",
    "name": "Smushers Slow Rising Squishy Faces 2 Pack (B0HH8WK4M9)",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Gummy Bear (Assorted)",
    "group": "needoh",
    "at": 1797421793
-  },
-  {
-   "asin": "B0D6D6TPQL",
-   "name": "NeeDoh Dream Drop (B0D6D6TPQL)",
-   "group": "needoh",
-   "at": 1797419234
   }
  ]
 }
