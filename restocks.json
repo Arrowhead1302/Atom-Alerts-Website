@@ -1,8 +1,14 @@
 {
- "updated": 1797467176,
+ "updated": 1797469101,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0DV4BFJBY",
+   "name": "NeeDoh Nice Cube Glow (Assorted)",
+   "group": "needoh",
+   "at": 1797458292
+  },
   {
    "asin": "B0G3GKTS46",
    "name": "NeeDoh Color Change Cube",
@@ -356,12 +362,6 @@
    "name": "Clickeez Series 3 12 Pack (B0GD9N7J9F)",
    "group": "Clickeez",
    "at": 1797350376
-  },
-  {
-   "asin": "B0B2HN96TZ",
-   "name": "NeeDoh Gummy Bear (Assorted)",
-   "group": "needoh",
-   "at": 1797348515
   }
  ]
 }
