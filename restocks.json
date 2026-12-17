@@ -1,8 +1,14 @@
 {
- "updated": 1797513697,
+ "updated": 1797515501,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0G3GMXY8V",
+   "name": "NeeDoh Squeezza",
+   "group": "needoh",
+   "at": 1797503033
+  },
   {
    "asin": "B0G3CV6Z9D",
    "name": "Ascended Heroes Booster Bundle",
@@ -356,12 +362,6 @@
    "name": "ORB Curiosities Juicy Crew Smushers Fruit 2 Pack (B0HNTP8CQF)",
    "group": "RMS Squishy",
    "at": 1797397816
-  },
-  {
-   "asin": "B0HNTX3DCJ",
-   "name": "Smushers Fruit 2 Pack",
-   "group": "RMS Squishy",
-   "at": 1797396843
   }
  ]
 }
