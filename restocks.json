@@ -1,8 +1,14 @@
 {
- "updated": 1797492178,
+ "updated": 1797495422,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0DV4BFJBY",
+   "name": "NeeDoh Nice Cube Glow (Assorted)",
+   "group": "needoh",
+   "at": 1797484609
+  },
   {
    "asin": "B0B4HVVN8B",
    "name": "NeeDoh Funky Pups",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Squeezza",
    "group": "needoh",
    "at": 1797379762
-  },
-  {
-   "asin": "B0DV4BFJBY",
-   "name": "NeeDoh Nice Cube Glow (Assorted)",
-   "group": "needoh",
-   "at": 1797378303
   }
  ]
 }
