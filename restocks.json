@@ -1,8 +1,20 @@
 {
- "updated": 1797544113,
+ "updated": 1797545917,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0H728GKDS",
+   "name": "NeeDoh Pink Purple",
+   "group": "needoh",
+   "at": 1797534474
+  },
+  {
+   "asin": "B0G3GKTS46",
+   "name": "NeeDoh Color Change Cube",
+   "group": "needoh",
+   "at": 1797533899
+  },
   {
    "asin": "B0C6X7XSZC",
    "name": "NeeDoh Teenie Funky Pups 3pk",
@@ -350,18 +362,6 @@
    "name": "Needoh Panic Pete",
    "group": "needoh",
    "at": 1797429397
-  },
-  {
-   "asin": "B0BQZDQN6Q",
-   "name": "NeeDoh Super Cool Cat",
-   "group": "needoh",
-   "at": 1797428965
-  },
-  {
-   "asin": "B0C6X7XSZC",
-   "name": "NeeDoh Teenie Funky Pups 3pk",
-   "group": "needoh",
-   "at": 1797428632
   }
  ]
 }
