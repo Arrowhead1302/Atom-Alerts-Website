@@ -1,8 +1,26 @@
 {
- "updated": 1797545917,
+ "updated": 1797547721,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0DV4BFJBY",
+   "name": "NeeDoh Nice Cube Glow (Assorted)",
+   "group": "needoh",
+   "at": 1797536575
+  },
+  {
+   "asin": "B0BQZFVJTB",
+   "name": "NeeDoh Nice Cube - Pack of 1",
+   "group": "needoh",
+   "at": 1797536566
+  },
+  {
+   "asin": "B0G3GL47H2",
+   "name": "NeeDoh Teenie Swirl 4 Pack",
+   "group": "needoh",
+   "at": 1797535787
+  },
   {
    "asin": "B0H728GKDS",
    "name": "NeeDoh Pink Purple",
@@ -344,24 +362,6 @@
    "name": "NeeDoh Good Vibes Only",
    "group": "needoh",
    "at": 1797432951
-  },
-  {
-   "asin": "B0HNTS47G6",
-   "name": "ORB Curiosities Wild Bunch Smushers Animal 2 Pack (B0HNTS47G6)",
-   "group": "RMS Squishy",
-   "at": 1797430267
-  },
-  {
-   "asin": "B0G3GMXY8V",
-   "name": "NeeDoh Squeezza",
-   "group": "needoh",
-   "at": 1797429663
-  },
-  {
-   "asin": "B0BQZFFZJZ",
-   "name": "Needoh Panic Pete",
-   "group": "needoh",
-   "at": 1797429397
   }
  ]
 }
