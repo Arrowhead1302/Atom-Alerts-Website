@@ -1,8 +1,14 @@
 {
- "updated": 1797623790,
+ "updated": 1797625954,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0DXRKN7KY",
+   "name": "NeeDoh Teenie 10-Pack",
+   "group": "needoh",
+   "at": 1797615056
+  },
   {
    "asin": "B0DV4BFJBY",
    "name": "NeeDoh Nice Cube Glow (Assorted)",
@@ -356,12 +362,6 @@
    "name": "Ascended Heroes Booster Bundle",
    "group": "Pokemon",
    "at": 1797502396
-  },
-  {
-   "asin": "B07KRL5KF8",
-   "name": "NeeDoh Brand Original Super",
-   "group": "needoh",
-   "at": 1797499764
   }
  ]
 }
