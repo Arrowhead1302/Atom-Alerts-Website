@@ -1,8 +1,14 @@
 {
- "updated": 1797575839,
+ "updated": 1797580403,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0D6D6TPQL",
+   "name": "NeeDoh Dream Drop (B0D6D6TPQL)",
+   "group": "needoh",
+   "at": 1797569500
+  },
   {
    "asin": "B0DV4BFJBY",
    "name": "NeeDoh Nice Cube Glow (Assorted)",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Gummy Bear (Assorted)",
    "group": "needoh",
    "at": 1797454485
-  },
-  {
-   "asin": "B0B4HVVN8B",
-   "name": "NeeDoh Funky Pups",
-   "group": "needoh",
-   "at": 1797451245
   }
  ]
 }
