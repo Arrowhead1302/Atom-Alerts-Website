@@ -1,8 +1,14 @@
 {
- "updated": 1797572232,
+ "updated": 1797574036,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0G3GF7FK2",
+   "name": "NeeDoh Teenie Fuzz Ball 4 Pack",
+   "group": "needoh",
+   "at": 1797562165
+  },
   {
    "asin": "B0G3GL47H2",
    "name": "NeeDoh Teenie Swirl 4 Pack",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Teenie Swirl 4 Pack",
    "group": "needoh",
    "at": 1797444151
-  },
-  {
-   "asin": "B0G3GH9L8B",
-   "name": "NeeDoh Cool Kitten Teenie Needoh 4 Pack",
-   "group": "needoh",
-   "at": 1797444073
   }
  ]
 }
