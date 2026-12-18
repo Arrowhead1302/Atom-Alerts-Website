@@ -1,8 +1,20 @@
 {
- "updated": 1797610445,
+ "updated": 1797612249,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0G3GH9L8B",
+   "name": "NeeDoh Cool Kitten Teenie Needoh 4 Pack",
+   "group": "needoh",
+   "at": 1797600718
+  },
+  {
+   "asin": "B0D6D6TPQL",
+   "name": "NeeDoh Dream Drop (B0D6D6TPQL)",
+   "group": "needoh",
+   "at": 1797600362
+  },
   {
    "asin": "B0G3GCVSV7",
    "name": "NeeDoh Hot Shot Teenie NeeDoh 4 Pack",
@@ -350,18 +362,6 @@
    "name": "NeeDoh Hot Shot Teenie NeeDoh 4 Pack",
    "group": "needoh",
    "at": 1797486487
-  },
-  {
-   "asin": "B0G3GKTS46",
-   "name": "NeeDoh Color Change Cube",
-   "group": "needoh",
-   "at": 1797484929
-  },
-  {
-   "asin": "B0DV4BFJBY",
-   "name": "NeeDoh Nice Cube Glow (Assorted)",
-   "group": "needoh",
-   "at": 1797484609
   }
  ]
 }
