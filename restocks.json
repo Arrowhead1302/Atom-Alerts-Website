@@ -1,8 +1,14 @@
 {
- "updated": 1797564896,
+ "updated": 1797566700,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0G3GKNMKP",
+   "name": "NeeDoh Wild Cats Fuzz Ball",
+   "group": "needoh",
+   "at": 1797555665
+  },
   {
    "asin": "B0G3GCVSV7",
    "name": "NeeDoh Hot Shot Teenie NeeDoh 4 Pack",
@@ -356,12 +362,6 @@
    "name": "ORB Curiosities Juicy Crew Smushers Fruit 2 Pack (B0HNTP8CQF)",
    "group": "RMS Squishy",
    "at": 1797442378
-  },
-  {
-   "asin": "B0D9ZP62TR",
-   "name": "NeeDoh Nice Berg",
-   "group": "needoh",
-   "at": 1797438966
   }
  ]
 }
