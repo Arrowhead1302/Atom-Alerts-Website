@@ -1,8 +1,14 @@
 {
- "updated": 1797580403,
+ "updated": 1797582207,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0GFGSS22C",
+   "name": "Clickeez Series 3 12-Pack",
+   "group": "Clickeez",
+   "at": 1797570235
+  },
   {
    "asin": "B0D6D6TPQL",
    "name": "NeeDoh Dream Drop (B0D6D6TPQL)",
@@ -356,12 +362,6 @@
    "name": "Smushers Slow Rising Squishy Faces 2 Pack (B0HH8WK4M9)",
    "group": "RMS Squishy",
    "at": 1797456149
-  },
-  {
-   "asin": "B0B2HN96TZ",
-   "name": "NeeDoh Gummy Bear (Assorted)",
-   "group": "needoh",
-   "at": 1797454485
   }
  ]
 }
