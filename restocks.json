@@ -1,8 +1,14 @@
 {
- "updated": 1797625954,
+ "updated": 1797628597,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0D9ZP62TR",
+   "name": "NeeDoh Nice Berg",
+   "group": "needoh",
+   "at": 1797617793
+  },
   {
    "asin": "B0DXRKN7KY",
    "name": "NeeDoh Teenie 10-Pack",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Squeezza",
    "group": "needoh",
    "at": 1797503033
-  },
-  {
-   "asin": "B0G3CV6Z9D",
-   "name": "Ascended Heroes Booster Bundle",
-   "group": "Pokemon",
-   "at": 1797502396
   }
  ]
 }
