@@ -1,8 +1,26 @@
 {
- "updated": 1797597344,
+ "updated": 1797599148,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0GJCTYLC6",
+   "name": "Candy Swirl Nice Cube",
+   "group": "needoh",
+   "at": 1797586971
+  },
+  {
+   "asin": "B0DV4BFJBY",
+   "name": "NeeDoh Nice Cube Glow (Assorted)",
+   "group": "needoh",
+   "at": 1797586728
+  },
+  {
+   "asin": "B0G3CV6Z9D",
+   "name": "Ascended Heroes Booster Bundle",
+   "group": "Pokemon",
+   "at": 1797586633
+  },
   {
    "asin": "B0DV49SQ71",
    "name": "NeeDoh SplootSplat -The Splat That Sploots",
@@ -344,24 +362,6 @@
    "name": "ORB Curiosities Wild Bunch Smushers Animal 2 Pack (B0HNTS47G6)",
    "group": "RMS Squishy",
    "at": 1797472763
-  },
-  {
-   "asin": "B0BQZFVJTB",
-   "name": "NeeDoh Nice Cube - Pack of 1",
-   "group": "needoh",
-   "at": 1797468891
-  },
-  {
-   "asin": "B0G3GF7FK2",
-   "name": "NeeDoh Teenie Fuzz Ball 4 Pack",
-   "group": "needoh",
-   "at": 1797466919
-  },
-  {
-   "asin": "B0G3GH9L8B",
-   "name": "NeeDoh Cool Kitten Teenie Needoh 4 Pack",
-   "group": "needoh",
-   "at": 1797466861
   }
  ]
 }
