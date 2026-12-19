@@ -1,8 +1,14 @@
 {
- "updated": 1797700111,
+ "updated": 1797701914,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0BQZFVJTB",
+   "name": "NeeDoh Nice Cube - Pack of 1",
+   "group": "needoh",
+   "at": 1797689384
+  },
   {
    "asin": "B0GGRKG4L3",
    "name": "Clickeez Deluxe Keychain Series 3 Bubble Pops",
@@ -356,12 +362,6 @@
    "name": "Candy Swirl Nice Cube",
    "group": "needoh",
    "at": 1797586971
-  },
-  {
-   "asin": "B0DV4BFJBY",
-   "name": "NeeDoh Nice Cube Glow (Assorted)",
-   "group": "needoh",
-   "at": 1797586728
   }
  ]
 }
