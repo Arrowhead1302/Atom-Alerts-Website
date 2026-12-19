@@ -1,8 +1,26 @@
 {
- "updated": 1797673074,
+ "updated": 1797674877,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B07XLDRB2S",
+   "name": "NeeDoh Color Change",
+   "group": "needoh",
+   "at": 1797663999
+  },
+  {
+   "asin": "B0DVZRP9MR",
+   "name": "NeeDoh Good Vibes Only",
+   "group": "needoh",
+   "at": 1797663893
+  },
+  {
+   "asin": "B0C6WZTWZ6",
+   "name": "NeeDoh Teenie Cool Cat 3pk",
+   "group": "needoh",
+   "at": 1797662553
+  },
   {
    "asin": "B0G3GKNMKP",
    "name": "NeeDoh Wild Cats Fuzz Ball",
@@ -344,24 +362,6 @@
    "name": "NeeDoh Dream Drop (B0D6D6TPQL)",
    "group": "needoh",
    "at": 1797569500
-  },
-  {
-   "asin": "B0DV4BFJBY",
-   "name": "NeeDoh Nice Cube Glow (Assorted)",
-   "group": "needoh",
-   "at": 1797564282
-  },
-  {
-   "asin": "B0H728GKDS",
-   "name": "NeeDoh Pink Purple",
-   "group": "needoh",
-   "at": 1797563671
-  },
-  {
-   "asin": "B0BQZFVJTB",
-   "name": "NeeDoh Nice Cube - Pack of 1",
-   "group": "needoh",
-   "at": 1797563585
   }
  ]
 }
