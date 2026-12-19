@@ -1,8 +1,14 @@
 {
- "updated": 1797697467,
+ "updated": 1797700111,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0GGRKG4L3",
+   "name": "Clickeez Deluxe Keychain Series 3 Bubble Pops",
+   "group": "Clickeez",
+   "at": 1797689221
+  },
   {
    "asin": "B0DV4BFJBY",
    "name": "NeeDoh Nice Cube Glow (Assorted)",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Nice Cube Glow (Assorted)",
    "group": "needoh",
    "at": 1797586728
-  },
-  {
-   "asin": "B0G3CV6Z9D",
-   "name": "Ascended Heroes Booster Bundle",
-   "group": "Pokemon",
-   "at": 1797586633
   }
  ]
 }
