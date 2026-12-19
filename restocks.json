@@ -1,8 +1,20 @@
 {
- "updated": 1797666703,
+ "updated": 1797668506,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0HBK9C59J",
+   "name": "Smushers Slow Rising Squishy Faces 2 Pack (B0HBK9C59J)",
+   "group": "RMS Squishy",
+   "at": 1797656005
+  },
+  {
+   "asin": "B0DR3H6G51",
+   "name": "NeeDoh Fuzz Ball Wonder Waves",
+   "group": "needoh",
+   "at": 1797655922
+  },
   {
    "asin": "B0FH7NNQWQ",
    "name": "NeeDoh Groovy Glob Orange",
@@ -350,18 +362,6 @@
    "name": "NeeDoh Teenie Fuzz Ball 4 Pack",
    "group": "needoh",
    "at": 1797562165
-  },
-  {
-   "asin": "B0G3GL47H2",
-   "name": "NeeDoh Teenie Swirl 4 Pack",
-   "group": "needoh",
-   "at": 1797561426
-  },
-  {
-   "asin": "B0BQZFFZJZ",
-   "name": "Needoh Panic Pete",
-   "group": "needoh",
-   "at": 1797558486
   }
  ]
 }
