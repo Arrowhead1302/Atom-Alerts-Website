@@ -1,8 +1,14 @@
 {
- "updated": 1797701914,
+ "updated": 1797703717,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0H728GKDS",
+   "name": "NeeDoh Pink Purple",
+   "group": "needoh",
+   "at": 1797691114
+  },
   {
    "asin": "B0BQZFVJTB",
    "name": "NeeDoh Nice Cube - Pack of 1",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Super Cool Cat",
    "group": "needoh",
    "at": 1797594123
-  },
-  {
-   "asin": "B0GJCTYLC6",
-   "name": "Candy Swirl Nice Cube",
-   "group": "needoh",
-   "at": 1797586971
   }
  ]
 }
