@@ -1,8 +1,14 @@
 {
- "updated": 1797664899,
+ "updated": 1797666703,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0FH7NNQWQ",
+   "name": "NeeDoh Groovy Glob Orange",
+   "group": "needoh",
+   "at": 1797655330
+  },
   {
    "asin": "B0BQZFFZJZ",
    "name": "Needoh Panic Pete",
@@ -356,12 +362,6 @@
    "name": "Needoh Panic Pete",
    "group": "needoh",
    "at": 1797558486
-  },
-  {
-   "asin": "B0G3GMXY8V",
-   "name": "NeeDoh Squeezza",
-   "group": "needoh",
-   "at": 1797557053
   }
  ]
 }
