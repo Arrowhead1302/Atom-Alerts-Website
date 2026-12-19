@@ -1,8 +1,14 @@
 {
- "updated": 1797695543,
+ "updated": 1797697467,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0DV4BFJBY",
+   "name": "NeeDoh Nice Cube Glow (Assorted)",
+   "group": "needoh",
+   "at": 1797686627
+  },
   {
    "asin": "B0G3GKTS46",
    "name": "NeeDoh Color Change Cube",
@@ -356,12 +362,6 @@
    "name": "Ascended Heroes Booster Bundle",
    "group": "Pokemon",
    "at": 1797586633
-  },
-  {
-   "asin": "B0DV49SQ71",
-   "name": "NeeDoh SplootSplat -The Splat That Sploots",
-   "group": "needoh",
-   "at": 1797586499
   }
  ]
 }
