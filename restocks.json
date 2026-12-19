@@ -1,8 +1,14 @@
 {
- "updated": 1797659368,
+ "updated": 1797661172,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0D9ZVQKTN",
+   "name": "NeeDoh Sugar Skull Cool Cats",
+   "group": "needoh",
+   "at": 1797649294
+  },
   {
    "asin": "B0HNTP8CQF",
    "name": "ORB Curiosities Juicy Crew Smushers Fruit 2 Pack (B0HNTP8CQF)",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Wild Cats Fuzz Ball",
    "group": "needoh",
    "at": 1797555665
-  },
-  {
-   "asin": "B0G3GCVSV7",
-   "name": "NeeDoh Hot Shot Teenie NeeDoh 4 Pack",
-   "group": "needoh",
-   "at": 1797554018
   }
  ]
 }
