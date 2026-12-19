@@ -1,8 +1,14 @@
 {
- "updated": 1797712735,
+ "updated": 1797714540,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0G3GFQTFZ",
+   "name": "NeeDoh Swirl Nice Berg",
+   "group": "needoh",
+   "at": 1797702501
+  },
   {
    "asin": "B0G3CV6Z9D",
    "name": "Ascended Heroes Booster Bundle",
@@ -356,12 +362,6 @@
    "name": "Smushers Slow Rising Squishy Faces 2 Pack (B0HH8WK4M9)",
    "group": "RMS Squishy",
    "at": 1797601601
-  },
-  {
-   "asin": "B0G3GH9L8B",
-   "name": "NeeDoh Cool Kitten Teenie Needoh 4 Pack",
-   "group": "needoh",
-   "at": 1797600718
   }
  ]
 }
