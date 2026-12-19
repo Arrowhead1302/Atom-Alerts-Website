@@ -1,8 +1,14 @@
 {
- "updated": 1797722234,
+ "updated": 1797724038,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0BQZFVJTB",
+   "name": "NeeDoh Nice Cube - Pack of 1",
+   "group": "needoh",
+   "at": 1797712264
+  },
   {
    "asin": "B0HBK9C59J",
    "name": "Smushers Slow Rising Squishy Faces 2 Pack (B0HBK9C59J)",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Nice Berg",
    "group": "needoh",
    "at": 1797617793
-  },
-  {
-   "asin": "B0DXRKN7KY",
-   "name": "NeeDoh Teenie 10-Pack",
-   "group": "needoh",
-   "at": 1797615056
   }
  ]
 }
