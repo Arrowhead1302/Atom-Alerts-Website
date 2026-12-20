@@ -1,8 +1,14 @@
 {
- "updated": 1797790156,
+ "updated": 1797791959,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0BQZFFZJZ",
+   "name": "Needoh Panic Pete",
+   "group": "needoh",
+   "at": 1797780884
+  },
   {
    "asin": "B0DV4BFJBY",
    "name": "NeeDoh Nice Cube Glow (Assorted)",
@@ -356,12 +362,6 @@
    "name": "Clickeez Deluxe Keychain Series 3 Bubble Pops",
    "group": "Clickeez",
    "at": 1797689221
-  },
-  {
-   "asin": "B0DV4BFJBY",
-   "name": "NeeDoh Nice Cube Glow (Assorted)",
-   "group": "needoh",
-   "at": 1797686627
   }
  ]
 }
