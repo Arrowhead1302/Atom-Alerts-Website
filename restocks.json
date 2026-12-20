@@ -1,8 +1,20 @@
 {
- "updated": 1797767799,
+ "updated": 1797769603,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0BQZDQN6Q",
+   "name": "NeeDoh Super Cool Cat",
+   "group": "needoh",
+   "at": 1797758747
+  },
+  {
+   "asin": "B0BQZFFZJZ",
+   "name": "Needoh Panic Pete",
+   "group": "needoh",
+   "at": 1797757129
+  },
   {
    "asin": "B0GGRKG4L3",
    "name": "Clickeez Deluxe Keychain Series 3 Bubble Pops",
@@ -350,18 +362,6 @@
    "name": "Smushers Slow Rising Squishy Faces 2 Pack (B0HBK9C59J)",
    "group": "RMS Squishy",
    "at": 1797656005
-  },
-  {
-   "asin": "B0DR3H6G51",
-   "name": "NeeDoh Fuzz Ball Wonder Waves",
-   "group": "needoh",
-   "at": 1797655922
-  },
-  {
-   "asin": "B0FH7NNQWQ",
-   "name": "NeeDoh Groovy Glob Orange",
-   "group": "needoh",
-   "at": 1797655330
   }
  ]
 }
