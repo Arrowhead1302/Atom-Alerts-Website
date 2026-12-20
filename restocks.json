@@ -1,8 +1,14 @@
 {
- "updated": 1797725842,
+ "updated": 1797727646,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0H72FFC44",
+   "name": "NeeDoh Purple Blue",
+   "group": "needoh",
+   "at": 1797715625
+  },
   {
    "asin": "B0DV4BFJBY",
    "name": "NeeDoh Nice Cube Glow (Assorted)",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Blue Green",
    "group": "needoh",
    "at": 1797619134
-  },
-  {
-   "asin": "B0BQZFVJTB",
-   "name": "NeeDoh Nice Cube - Pack of 1",
-   "group": "needoh",
-   "at": 1797619094
   }
  ]
 }
