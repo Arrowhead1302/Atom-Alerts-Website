@@ -1,8 +1,14 @@
 {
- "updated": 1797742434,
+ "updated": 1797744717,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0G3GFQTFZ",
+   "name": "NeeDoh Swirl Nice Berg",
+   "group": "needoh",
+   "at": 1797733889
+  },
   {
    "asin": "B0G3GF7FK2",
    "name": "NeeDoh Teenie Fuzz Ball 4 Pack",
@@ -356,12 +362,6 @@
    "name": "NeeDoh SplootSplat -The Splat That Sploots",
    "group": "needoh",
    "at": 1797630642
-  },
-  {
-   "asin": "B0G3GKTS46",
-   "name": "NeeDoh Color Change Cube",
-   "group": "needoh",
-   "at": 1797629792
   }
  ]
 }
