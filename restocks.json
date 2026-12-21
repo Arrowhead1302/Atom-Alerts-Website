@@ -1,8 +1,20 @@
 {
- "updated": 1797838213,
+ "updated": 1797843497,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0GFGSS22C",
+   "name": "Clickeez Series 3 12-Pack",
+   "group": "Clickeez",
+   "at": 1797832697
+  },
+  {
+   "asin": "B0G78HDPPR",
+   "name": "Pokémon TCG: Mega Evolution—Ascended Heroes Mega Meganium/Emboar/Feraligatr ex Box",
+   "group": "Pokemon",
+   "at": 1797832619
+  },
   {
    "asin": "B0D6D6TPQL",
    "name": "NeeDoh Dream Drop (B0D6D6TPQL)",
@@ -350,18 +362,6 @@
    "name": "Needoh Panic Pete",
    "group": "needoh",
    "at": 1797718928
-  },
-  {
-   "asin": "B0H72FFC44",
-   "name": "NeeDoh Purple Blue",
-   "group": "needoh",
-   "at": 1797715625
-  },
-  {
-   "asin": "B0DV4BFJBY",
-   "name": "NeeDoh Nice Cube Glow (Assorted)",
-   "group": "needoh",
-   "at": 1797714995
   }
  ]
 }
