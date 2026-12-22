@@ -1,8 +1,14 @@
 {
- "updated": 1797916343,
+ "updated": 1797918148,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0DTY5228W",
+   "name": "Charizard ex Special Collection",
+   "group": "Pokemon",
+   "at": 1797906782
+  },
   {
    "asin": "B0GHN2RCNT",
    "name": "Clickeez Series 3 2 Pack (B0GHN2RCNT)",
@@ -356,12 +362,6 @@
    "name": "NeeDoh SplootSplat -The Splat That Sploots",
    "group": "needoh",
    "at": 1797787616
-  },
-  {
-   "asin": "B0G3CV6Z9D",
-   "name": "Ascended Heroes Booster Bundle",
-   "group": "Pokemon",
-   "at": 1797786527
   }
  ]
 }
