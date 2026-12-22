@@ -1,8 +1,14 @@
 {
- "updated": 1797920552,
+ "updated": 1797922356,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0G3GL47H2",
+   "name": "NeeDoh Teenie Swirl 4 Pack",
+   "group": "needoh",
+   "at": 1797910184
+  },
   {
    "asin": "B0B4HVVN8B",
    "name": "NeeDoh Funky Pups",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Dream Drop (B0D6D6TPQL)",
    "group": "needoh",
    "at": 1797794643
-  },
-  {
-   "asin": "B0D9ZVQKTN",
-   "name": "NeeDoh Sugar Skull Cool Cats",
-   "group": "needoh",
-   "at": 1797794499
   }
  ]
 }
