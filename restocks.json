@@ -1,8 +1,20 @@
 {
- "updated": 1797964664,
+ "updated": 1797966469,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0GFGSS22C",
+   "name": "Clickeez Series 3 12-Pack",
+   "group": "Clickeez",
+   "at": 1797955248
+  },
+  {
+   "asin": "B0G3GMXY8V",
+   "name": "NeeDoh Squeezza",
+   "group": "needoh",
+   "at": 1797955011
+  },
   {
    "asin": "B0D6D6TPQL",
    "name": "NeeDoh Dream Drop (B0D6D6TPQL)",
@@ -350,18 +362,6 @@
    "name": "NeeDoh Color Change",
    "group": "needoh",
    "at": 1797852300
-  },
-  {
-   "asin": "B0G3GKTS46",
-   "name": "NeeDoh Color Change Cube",
-   "group": "needoh",
-   "at": 1797849981
-  },
-  {
-   "asin": "B0G3CV6Z9D",
-   "name": "Ascended Heroes Booster Bundle",
-   "group": "Pokemon",
-   "at": 1797847481
   }
  ]
 }
