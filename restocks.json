@@ -1,8 +1,14 @@
 {
- "updated": 1797922356,
+ "updated": 1797924160,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0G3GMXY8V",
+   "name": "NeeDoh Squeezza",
+   "group": "needoh",
+   "at": 1797913343
+  },
   {
    "asin": "B0G3GL47H2",
    "name": "NeeDoh Teenie Swirl 4 Pack",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Fuzz Ball Wonder Waves",
    "group": "needoh",
    "at": 1797794715
-  },
-  {
-   "asin": "B0D6D6TPQL",
-   "name": "NeeDoh Dream Drop (B0D6D6TPQL)",
-   "group": "needoh",
-   "at": 1797794643
   }
  ]
 }
