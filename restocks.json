@@ -1,8 +1,26 @@
 {
- "updated": 1797970077,
+ "updated": 1797971881,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0GRSZ5TDC",
+   "name": "NeeDoh Teenie Color Change 4pk",
+   "group": "needoh",
+   "at": 1797961067
+  },
+  {
+   "asin": "B0DXRKN7KY",
+   "name": "NeeDoh Teenie 10-Pack",
+   "group": "needoh",
+   "at": 1797960279
+  },
+  {
+   "asin": "B0B2HN96TZ",
+   "name": "NeeDoh Gummy Bear (Assorted)",
+   "group": "needoh",
+   "at": 1797959571
+  },
   {
    "asin": "B0G3GH9L8B",
    "name": "NeeDoh Cool Kitten Teenie Needoh 4 Pack",
@@ -344,24 +362,6 @@
    "name": "NeeDoh Fuzz Ball Wonder Waves",
    "group": "needoh",
    "at": 1797862652
-  },
-  {
-   "asin": "B0B2HN96TZ",
-   "name": "NeeDoh Gummy Bear (Assorted)",
-   "group": "needoh",
-   "at": 1797862416
-  },
-  {
-   "asin": "B0GW2DK37Q",
-   "name": "First Partner Illustration Collection - Series 2",
-   "group": "Pokemon",
-   "at": 1797860842
-  },
-  {
-   "asin": "B0G3GMXY8V",
-   "name": "NeeDoh Squeezza",
-   "group": "needoh",
-   "at": 1797860713
   }
  ]
 }
