@@ -1,8 +1,14 @@
 {
- "updated": 1798003743,
+ "updated": 1798005547,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0GHN2RCNT",
+   "name": "Clickeez Series 3 2 Pack (B0GHN2RCNT)",
+   "group": "Clickeez",
+   "at": 1797993386
+  },
   {
    "asin": "B0C6X7XSZC",
    "name": "NeeDoh Teenie Funky Pups 3pk",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Color Change Cube",
    "group": "needoh",
    "at": 1797901876
-  },
-  {
-   "asin": "B0DV4BFJBY",
-   "name": "NeeDoh Nice Cube Glow (Assorted)",
-   "group": "needoh",
-   "at": 1797894535
   }
  ]
 }
