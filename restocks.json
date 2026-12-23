@@ -1,8 +1,14 @@
 {
- "updated": 1798051469,
+ "updated": 1798053273,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0GW2DK37Q",
+   "name": "First Partner Illustration Collection - Series 2",
+   "group": "Pokemon",
+   "at": 1798041217
+  },
   {
    "asin": "B0G3GKTS46",
    "name": "NeeDoh Color Change Cube",
@@ -356,12 +362,6 @@
    "name": "Clickeez Series 3 2 Pack (B0GHN2RCNT)",
    "group": "Clickeez",
    "at": 1797949699
-  },
-  {
-   "asin": "B0G3GCVSV7",
-   "name": "NeeDoh Hot Shot Teenie NeeDoh 4 Pack",
-   "group": "needoh",
-   "at": 1797948439
   }
  ]
 }
