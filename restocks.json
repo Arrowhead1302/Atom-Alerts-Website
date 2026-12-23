@@ -1,8 +1,26 @@
 {
- "updated": 1797993283,
+ "updated": 1797995087,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0B2HN96TZ",
+   "name": "NeeDoh Gummy Bear (Assorted)",
+   "group": "needoh",
+   "at": 1797984144
+  },
+  {
+   "asin": "B0GRSZ5TDC",
+   "name": "NeeDoh Teenie Color Change 4pk",
+   "group": "needoh",
+   "at": 1797982960
+  },
+  {
+   "asin": "B0G3GF7FK2",
+   "name": "NeeDoh Teenie Fuzz Ball 4 Pack",
+   "group": "needoh",
+   "at": 1797982750
+  },
   {
    "asin": "B0DXRKN7KY",
    "name": "NeeDoh Teenie 10-Pack",
@@ -344,24 +362,6 @@
    "name": "NeeDoh Teenie Fuzz Ball 4 Pack",
    "group": "needoh",
    "at": 1797888094
-  },
-  {
-   "asin": "B0GHN2RCNT",
-   "name": "Clickeez Series 3 2 Pack (B0GHN2RCNT)",
-   "group": "Clickeez",
-   "at": 1797883388
-  },
-  {
-   "asin": "B0G3GCVSV7",
-   "name": "NeeDoh Hot Shot Teenie NeeDoh 4 Pack",
-   "group": "needoh",
-   "at": 1797880157
-  },
-  {
-   "asin": "B0G3GKTS46",
-   "name": "NeeDoh Color Change Cube",
-   "group": "needoh",
-   "at": 1797879510
   }
  ]
 }
