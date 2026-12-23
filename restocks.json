@@ -1,8 +1,14 @@
 {
- "updated": 1798056882,
+ "updated": 1798058686,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0DV4BFJBY",
+   "name": "NeeDoh Nice Cube Glow (Assorted)",
+   "group": "needoh",
+   "at": 1798046124
+  },
   {
    "asin": "B0G3CV6Z9D",
    "name": "Ascended Heroes Booster Bundle",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Fuzz Ball Wonder Waves",
    "group": "needoh",
    "at": 1797951575
-  },
-  {
-   "asin": "B0DV4BFJBY",
-   "name": "NeeDoh Nice Cube Glow (Assorted)",
-   "group": "needoh",
-   "at": 1797950569
   }
  ]
 }
