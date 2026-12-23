@@ -1,8 +1,14 @@
 {
- "updated": 1798055078,
+ "updated": 1798056882,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0G3CV6Z9D",
+   "name": "Ascended Heroes Booster Bundle",
+   "group": "Pokemon",
+   "at": 1798044902
+  },
   {
    "asin": "B0G3GCVSV7",
    "name": "NeeDoh Hot Shot Teenie NeeDoh 4 Pack",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Nice Cube Glow (Assorted)",
    "group": "needoh",
    "at": 1797950569
-  },
-  {
-   "asin": "B0BQZFFZJZ",
-   "name": "Needoh Panic Pete",
-   "group": "needoh",
-   "at": 1797950282
   }
  ]
 }
