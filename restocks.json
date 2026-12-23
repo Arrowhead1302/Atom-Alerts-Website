@@ -1,8 +1,14 @@
 {
- "updated": 1798024063,
+ "updated": 1798025867,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0GHN2RCNT",
+   "name": "Clickeez Series 3 2 Pack (B0GHN2RCNT)",
+   "group": "Clickeez",
+   "at": 1798015003
+  },
   {
    "asin": "B0BQZFVJTB",
    "name": "NeeDoh Nice Cube - Pack of 1",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Dream Drop (B0D6D6TPQL)",
    "group": "needoh",
    "at": 1797920057
-  },
-  {
-   "asin": "B0GFGSS22C",
-   "name": "Clickeez Series 3 12-Pack",
-   "group": "Clickeez",
-   "at": 1797919589
   }
  ]
 }
