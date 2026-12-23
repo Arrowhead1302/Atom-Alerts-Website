@@ -1,8 +1,14 @@
 {
- "updated": 1798049665,
+ "updated": 1798051469,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0G3GKTS46",
+   "name": "NeeDoh Color Change Cube",
+   "group": "needoh",
+   "at": 1798039831
+  },
   {
    "asin": "B0DR3H6G51",
    "name": "NeeDoh Fuzz Ball Wonder Waves",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Hot Shot Teenie NeeDoh 4 Pack",
    "group": "needoh",
    "at": 1797948439
-  },
-  {
-   "asin": "B0HH8WK4M9",
-   "name": "Smushers Slow Rising Squishy Faces 2 Pack (B0HH8WK4M9)",
-   "group": "RMS Squishy",
-   "at": 1797941847
   }
  ]
 }
