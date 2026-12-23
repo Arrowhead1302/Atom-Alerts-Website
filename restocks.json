@@ -1,8 +1,14 @@
 {
- "updated": 1798015646,
+ "updated": 1798017449,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0G3GCVSV7",
+   "name": "NeeDoh Hot Shot Teenie NeeDoh 4 Pack",
+   "group": "needoh",
+   "at": 1798005140
+  },
   {
    "asin": "B0GRSZ5TDC",
    "name": "NeeDoh Teenie Color Change 4pk",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Squeezza",
    "group": "needoh",
    "at": 1797913343
-  },
-  {
-   "asin": "B0G3GL47H2",
-   "name": "NeeDoh Teenie Swirl 4 Pack",
-   "group": "needoh",
-   "at": 1797910184
   }
  ]
 }
