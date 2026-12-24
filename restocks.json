@@ -1,8 +1,14 @@
 {
- "updated": 1798150035,
+ "updated": 1798151839,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0C6WZTWZ6",
+   "name": "NeeDoh Teenie Cool Cat 3pk",
+   "group": "needoh",
+   "at": 1798139875
+  },
   {
    "asin": "B0D9ZP62TR",
    "name": "NeeDoh Nice Berg",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Color Change Cube",
    "group": "needoh",
    "at": 1798039831
-  },
-  {
-   "asin": "B0DR3H6G51",
-   "name": "NeeDoh Fuzz Ball Wonder Waves",
-   "group": "needoh",
-   "at": 1798038859
   }
  ]
 }
