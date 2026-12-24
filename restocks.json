@@ -1,8 +1,14 @@
 {
- "updated": 1798092581,
+ "updated": 1798095465,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0DR3H6G51",
+   "name": "NeeDoh Fuzz Ball Wonder Waves",
+   "group": "needoh",
+   "at": 1798084652
+  },
   {
    "asin": "B0GHN2RCNT",
    "name": "Clickeez Series 3 2 Pack (B0GHN2RCNT)",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Gummy Bear (Assorted)",
    "group": "needoh",
    "at": 1797984144
-  },
-  {
-   "asin": "B0GRSZ5TDC",
-   "name": "NeeDoh Teenie Color Change 4pk",
-   "group": "needoh",
-   "at": 1797982960
   }
  ]
 }
