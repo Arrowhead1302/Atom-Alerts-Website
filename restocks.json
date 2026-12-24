@@ -1,8 +1,14 @@
 {
- "updated": 1798108084,
+ "updated": 1798111208,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0DVZRP9MR",
+   "name": "NeeDoh Good Vibes Only",
+   "group": "needoh",
+   "at": 1798100373
+  },
   {
    "asin": "B0DXRKN7KY",
    "name": "NeeDoh Teenie 10-Pack",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Sugar Skull Cool Cats",
    "group": "needoh",
    "at": 1797989182
-  },
-  {
-   "asin": "B07XLDRB2S",
-   "name": "NeeDoh Color Change",
-   "group": "needoh",
-   "at": 1797988903
   }
  ]
 }
