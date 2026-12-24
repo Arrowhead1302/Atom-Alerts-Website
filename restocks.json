@@ -1,8 +1,14 @@
 {
- "updated": 1798128159,
+ "updated": 1798129962,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0B2HN96TZ",
+   "name": "NeeDoh Gummy Bear (Assorted)",
+   "group": "needoh",
+   "at": 1798118854
+  },
   {
    "asin": "B0D9ZP62TR",
    "name": "NeeDoh Nice Berg",
@@ -356,12 +362,6 @@
    "name": "Clickeez Series 3 2 Pack (B0GHN2RCNT)",
    "group": "Clickeez",
    "at": 1798015003
-  },
-  {
-   "asin": "B0BQZFVJTB",
-   "name": "NeeDoh Nice Cube - Pack of 1",
-   "group": "needoh",
-   "at": 1798013152
   }
  ]
 }
