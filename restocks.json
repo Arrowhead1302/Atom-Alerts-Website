@@ -1,8 +1,14 @@
 {
- "updated": 1798114816,
+ "updated": 1798116619,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0DV4BFJBY",
+   "name": "NeeDoh Nice Cube Glow (Assorted)",
+   "group": "needoh",
+   "at": 1798105799
+  },
   {
    "asin": "B0GHN2RCNT",
    "name": "Clickeez Series 3 2 Pack (B0GHN2RCNT)",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Dream Drop (B0D6D6TPQL)",
    "group": "needoh",
    "at": 1798002375
-  },
-  {
-   "asin": "B0D9ZP62TR",
-   "name": "NeeDoh Nice Berg",
-   "group": "needoh",
-   "at": 1798001489
   }
  ]
 }
