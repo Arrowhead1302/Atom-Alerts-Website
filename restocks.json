@@ -1,8 +1,14 @@
 {
- "updated": 1798124551,
+ "updated": 1798126355,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0GRSZ5TDC",
+   "name": "NeeDoh Teenie Color Change 4pk",
+   "group": "needoh",
+   "at": 1798114308
+  },
   {
    "asin": "B0G3GGQRSL",
    "name": "NeeDoh Teenie Fab Four NeeDoh 4 Pack",
@@ -356,12 +362,6 @@
    "name": "Q4 Pokeball Tins",
    "group": "Pokemon",
    "at": 1798011259
-  },
-  {
-   "asin": "B0DV4BFJBY",
-   "name": "NeeDoh Nice Cube Glow (Assorted)",
-   "group": "needoh",
-   "at": 1798009309
   }
  ]
 }
