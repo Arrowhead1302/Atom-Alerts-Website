@@ -1,8 +1,14 @@
 {
- "updated": 1798121307,
+ "updated": 1798124551,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0G3GGQRSL",
+   "name": "NeeDoh Teenie Fab Four NeeDoh 4 Pack",
+   "group": "needoh",
+   "at": 1798113718
+  },
   {
    "asin": "B0DR3H6G51",
    "name": "NeeDoh Fuzz Ball Wonder Waves",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Nice Cube Glow (Assorted)",
    "group": "needoh",
    "at": 1798009309
-  },
-  {
-   "asin": "B0G3GCVSV7",
-   "name": "NeeDoh Hot Shot Teenie NeeDoh 4 Pack",
-   "group": "needoh",
-   "at": 1798005140
   }
  ]
 }
