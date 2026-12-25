@@ -1,8 +1,14 @@
 {
- "updated": 1798173349,
+ "updated": 1798175633,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0GHN2RCNT",
+   "name": "Clickeez Series 3 2 Pack (B0GHN2RCNT)",
+   "group": "Clickeez",
+   "at": 1798164750
+  },
   {
    "asin": "B0D9ZP62TR",
    "name": "NeeDoh Nice Berg",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Wild Cats Fuzz Ball",
    "group": "needoh",
    "at": 1798053932
-  },
-  {
-   "asin": "B0D9ZVQKTN",
-   "name": "NeeDoh Sugar Skull Cool Cats",
-   "group": "needoh",
-   "at": 1798051252
   }
  ]
 }
