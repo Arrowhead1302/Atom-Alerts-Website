@@ -1,8 +1,14 @@
 {
- "updated": 1798219730,
+ "updated": 1798224054,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0D9ZP62TR",
+   "name": "NeeDoh Nice Berg",
+   "group": "needoh",
+   "at": 1798213144
+  },
   {
    "asin": "B0GHN2RCNT",
    "name": "Clickeez Series 3 2 Pack (B0GHN2RCNT)",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Dream Drop (B0D6D6TPQL)",
    "group": "needoh",
    "at": 1798081253
-  },
-  {
-   "asin": "B0G3GH9L8B",
-   "name": "NeeDoh Cool Kitten Teenie Needoh 4 Pack",
-   "group": "needoh",
-   "at": 1798079731
   }
  ]
 }
