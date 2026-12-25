@@ -1,8 +1,14 @@
 {
- "updated": 1798206028,
+ "updated": 1798207952,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0DR3H6G51",
+   "name": "NeeDoh Fuzz Ball Wonder Waves",
+   "group": "needoh",
+   "at": 1798197051
+  },
   {
    "asin": "B0BQZFVJTB",
    "name": "NeeDoh Nice Cube - Pack of 1",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Teenie Color Change 4pk",
    "group": "needoh",
    "at": 1798070693
-  },
-  {
-   "asin": "B0DXRKN7KY",
-   "name": "NeeDoh Teenie 10-Pack",
-   "group": "needoh",
-   "at": 1798070673
   }
  ]
 }
