@@ -1,8 +1,14 @@
 {
- "updated": 1798255658,
+ "updated": 1798259142,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0G3GMXY8V",
+   "name": "NeeDoh Squeezza",
+   "group": "needoh",
+   "at": 1798248274
+  },
   {
    "asin": "B0DR3H6G51",
    "name": "NeeDoh Fuzz Ball Wonder Waves",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Nice Cube Glow (Assorted)",
    "group": "needoh",
    "at": 1798105799
-  },
-  {
-   "asin": "B0GHN2RCNT",
-   "name": "Clickeez Series 3 2 Pack (B0GHN2RCNT)",
-   "group": "Clickeez",
-   "at": 1798103734
   }
  ]
 }
