@@ -1,8 +1,20 @@
 {
- "updated": 1798318982,
+ "updated": 1798320786,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0DV4BFJBY",
+   "name": "NeeDoh Nice Cube Glow (Assorted)",
+   "group": "needoh",
+   "at": 1798309823
+  },
+  {
+   "asin": "B0C6WZTWZ6",
+   "name": "NeeDoh Teenie Cool Cat 3pk",
+   "group": "needoh",
+   "at": 1798309022
+  },
   {
    "asin": "B0DR3H6G51",
    "name": "NeeDoh Fuzz Ball Wonder Waves",
@@ -350,18 +362,6 @@
    "name": "Clickeez Series 3 2 Pack (B0GHN2RCNT)",
    "group": "Clickeez",
    "at": 1798186449
-  },
-  {
-   "asin": "B0D9ZP62TR",
-   "name": "NeeDoh Nice Berg",
-   "group": "needoh",
-   "at": 1798183759
-  },
-  {
-   "asin": "B0GRSZ5TDC",
-   "name": "NeeDoh Teenie Color Change 4pk",
-   "group": "needoh",
-   "at": 1798180421
   }
  ]
 }
