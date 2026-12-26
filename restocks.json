@@ -1,8 +1,20 @@
 {
- "updated": 1798323069,
+ "updated": 1798325352,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0D9ZVQKTN",
+   "name": "NeeDoh Sugar Skull Cool Cats",
+   "group": "needoh",
+   "at": 1798314439
+  },
+  {
+   "asin": "B0D9ZP62TR",
+   "name": "NeeDoh Nice Berg",
+   "group": "needoh",
+   "at": 1798314435
+  },
   {
    "asin": "B0D6D6TPQL",
    "name": "NeeDoh Dream Drop (B0D6D6TPQL)",
@@ -350,18 +362,6 @@
    "name": "NeeDoh Fuzz Ball Wonder Waves",
    "group": "needoh",
    "at": 1798197051
-  },
-  {
-   "asin": "B0BQZFVJTB",
-   "name": "NeeDoh Nice Cube - Pack of 1",
-   "group": "needoh",
-   "at": 1798195186
-  },
-  {
-   "asin": "B0D6D6TPQL",
-   "name": "NeeDoh Dream Drop (B0D6D6TPQL)",
-   "group": "needoh",
-   "at": 1798191908
   }
  ]
 }
