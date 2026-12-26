@@ -1,8 +1,14 @@
 {
- "updated": 1798262749,
+ "updated": 1798265152,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0GD9N7J9F",
+   "name": "Clickeez Series 3 12 Pack (B0GD9N7J9F)",
+   "group": "Clickeez",
+   "at": 1798254338
+  },
   {
    "asin": "B0C6WZTWZ6",
    "name": "NeeDoh Teenie Cool Cat 3pk",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Teenie Color Change 4pk",
    "group": "needoh",
    "at": 1798114308
-  },
-  {
-   "asin": "B0G3GGQRSL",
-   "name": "NeeDoh Teenie Fab Four NeeDoh 4 Pack",
-   "group": "needoh",
-   "at": 1798113718
   }
  ]
 }
