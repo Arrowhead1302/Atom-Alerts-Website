@@ -1,8 +1,26 @@
 {
- "updated": 1798301677,
+ "updated": 1798303481,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0G3CV6Z9D",
+   "name": "Ascended Heroes Booster Bundle",
+   "group": "Pokemon",
+   "at": 1798291875
+  },
+  {
+   "asin": "B0D9ZP62TR",
+   "name": "NeeDoh Nice Berg",
+   "group": "needoh",
+   "at": 1798291594
+  },
+  {
+   "asin": "B0GD9N7J9F",
+   "name": "Clickeez Series 3 12 Pack (B0GD9N7J9F)",
+   "group": "Clickeez",
+   "at": 1798291348
+  },
   {
    "asin": "B0G3GMXY8V",
    "name": "NeeDoh Squeezza",
@@ -344,24 +362,6 @@
    "name": "NeeDoh Teenie Fuzz Ball 3pk",
    "group": "needoh",
    "at": 1798160745
-  },
-  {
-   "asin": "B0GRSZ5TDC",
-   "name": "NeeDoh Teenie Color Change 4pk",
-   "group": "needoh",
-   "at": 1798157923
-  },
-  {
-   "asin": "B0BQZDQN6Q",
-   "name": "NeeDoh Super Cool Cat",
-   "group": "needoh",
-   "at": 1798156577
-  },
-  {
-   "asin": "B0DR3H6G51",
-   "name": "NeeDoh Fuzz Ball Wonder Waves",
-   "group": "needoh",
-   "at": 1798152670
   }
  ]
 }
