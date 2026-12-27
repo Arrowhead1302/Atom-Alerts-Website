@@ -1,8 +1,20 @@
 {
- "updated": 1798385440,
+ "updated": 1798387244,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0G3GMXY8V",
+   "name": "NeeDoh Squeezza",
+   "group": "needoh",
+   "at": 1798375730
+  },
+  {
+   "asin": "B0HGX6QP85",
+   "name": "Clickeez Series 4 Color Pop 5-Pack",
+   "group": "Clickeez",
+   "at": 1798375644
+  },
   {
    "asin": "B0GD9N7J9F",
    "name": "Clickeez Series 3 12 Pack (B0GD9N7J9F)",
@@ -350,18 +362,6 @@
    "name": "NeeDoh Teenie Color Change 4pk",
    "group": "needoh",
    "at": 1798272643
-  },
-  {
-   "asin": "B0B2HN96TZ",
-   "name": "NeeDoh Gummy Bear (Assorted)",
-   "group": "needoh",
-   "at": 1798270454
-  },
-  {
-   "asin": "B0D9ZP62TR",
-   "name": "NeeDoh Nice Berg",
-   "group": "needoh",
-   "at": 1798267021
   }
  ]
 }
