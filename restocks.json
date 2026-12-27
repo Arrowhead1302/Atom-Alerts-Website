@@ -1,8 +1,14 @@
 {
- "updated": 1798403711,
+ "updated": 1798405514,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0BQZFVJTB",
+   "name": "NeeDoh Nice Cube - Pack of 1",
+   "group": "needoh",
+   "at": 1798394147
+  },
   {
    "asin": "B0G3GKTS46",
    "name": "NeeDoh Color Change Cube",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Gummy Bear (Assorted)",
    "group": "needoh",
    "at": 1798295047
-  },
-  {
-   "asin": "B0G3CV6Z9D",
-   "name": "Ascended Heroes Booster Bundle",
-   "group": "Pokemon",
-   "at": 1798291875
   }
  ]
 }
