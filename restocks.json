@@ -1,8 +1,14 @@
 {
- "updated": 1798358291,
+ "updated": 1798360094,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0HNTX3DCJ",
+   "name": "Smushers Fruit 2 Pack",
+   "group": "RMS Squishy",
+   "at": 1798348033
+  },
   {
    "asin": "B0G3GKTS46",
    "name": "NeeDoh Color Change Cube",
@@ -356,12 +362,6 @@
    "name": "Clickeez Series 3 12 Pack (B0GD9N7J9F)",
    "group": "Clickeez",
    "at": 1798254338
-  },
-  {
-   "asin": "B0C6WZTWZ6",
-   "name": "NeeDoh Teenie Cool Cat 3pk",
-   "group": "needoh",
-   "at": 1798250539
   }
  ]
 }
