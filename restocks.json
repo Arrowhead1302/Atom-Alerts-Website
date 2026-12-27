@@ -1,8 +1,14 @@
 {
- "updated": 1798332567,
+ "updated": 1798334371,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0G3GKTS46",
+   "name": "NeeDoh Color Change Cube",
+   "group": "needoh",
+   "at": 1798322855
+  },
   {
    "asin": "B0G3GH9L8B",
    "name": "NeeDoh Cool Kitten Teenie Needoh 4 Pack",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Cool Kitten Teenie Needoh 4 Pack",
    "group": "needoh",
    "at": 1798219138
-  },
-  {
-   "asin": "B0G3GKTS46",
-   "name": "NeeDoh Color Change Cube",
-   "group": "needoh",
-   "at": 1798214851
   }
  ]
 }
