@@ -1,8 +1,26 @@
 {
- "updated": 1798352880,
+ "updated": 1798354683,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0HGX6QP85",
+   "name": "Clickeez Series 4 Color Pop 5-Pack",
+   "group": "Clickeez",
+   "at": 1798343770
+  },
+  {
+   "asin": "B0H72DC5YT",
+   "name": "NeeDoh Blue Green",
+   "group": "needoh",
+   "at": 1798343007
+  },
+  {
+   "asin": "B0HBK9C59J",
+   "name": "Smushers Slow Rising Squishy Faces 2 Pack (B0HBK9C59J)",
+   "group": "RMS Squishy",
+   "at": 1798342794
+  },
   {
    "asin": "B0GD9N7J9F",
    "name": "Clickeez Series 3 12 Pack (B0GD9N7J9F)",
@@ -344,24 +362,6 @@
    "name": "NeeDoh Dream Drop (B0D6D6TPQL)",
    "group": "needoh",
    "at": 1798243002
-  },
-  {
-   "asin": "B0HBK9C59J",
-   "name": "Smushers Slow Rising Squishy Faces 2 Pack (B0HBK9C59J)",
-   "group": "RMS Squishy",
-   "at": 1798240170
-  },
-  {
-   "asin": "B0D9ZP62TR",
-   "name": "NeeDoh Nice Berg",
-   "group": "needoh",
-   "at": 1798236131
-  },
-  {
-   "asin": "B0HBKBJ83Z",
-   "name": "Smushers Slow Rising Squishy Faces 2 Pack (B0HBKBJ83Z)",
-   "group": "RMS Squishy",
-   "at": 1798232485
   }
  ]
 }
