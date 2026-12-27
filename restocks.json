@@ -1,8 +1,14 @@
 {
- "updated": 1798344019,
+ "updated": 1798347468,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0D9ZP62TR",
+   "name": "NeeDoh Nice Berg",
+   "group": "needoh",
+   "at": 1798336655
+  },
   {
    "asin": "B0G3GMXY8V",
    "name": "NeeDoh Squeezza",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Sugar Skull Cool Cats",
    "group": "needoh",
    "at": 1798223912
-  },
-  {
-   "asin": "B0BQZFVJTB",
-   "name": "NeeDoh Nice Cube - Pack of 1",
-   "group": "needoh",
-   "at": 1798223563
   }
  ]
 }
