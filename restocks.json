@@ -1,8 +1,14 @@
 {
- "updated": 1798401187,
+ "updated": 1798403711,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0G3GKTS46",
+   "name": "NeeDoh Color Change Cube",
+   "group": "needoh",
+   "at": 1798392815
+  },
   {
    "asin": "B0D9ZP62TR",
    "name": "NeeDoh Nice Berg",
@@ -356,12 +362,6 @@
    "name": "Ascended Heroes Booster Bundle",
    "group": "Pokemon",
    "at": 1798291875
-  },
-  {
-   "asin": "B0D9ZP62TR",
-   "name": "NeeDoh Nice Berg",
-   "group": "needoh",
-   "at": 1798291594
   }
  ]
 }
