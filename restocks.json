@@ -1,8 +1,38 @@
 {
- "updated": 1798485556,
+ "updated": 1798487360,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0GD9N7J9F",
+   "name": "Clickeez Series 3 12 Pack (B0GD9N7J9F)",
+   "group": "Clickeez",
+   "at": 1798476559
+  },
+  {
+   "asin": "B0C6XBP4CW",
+   "name": "NeeDoh Gumdrop - Pack of 1",
+   "group": "needoh",
+   "at": 1798476481
+  },
+  {
+   "asin": "B0G3GCVSV7",
+   "name": "NeeDoh Hot Shot Teenie NeeDoh 4 Pack",
+   "group": "needoh",
+   "at": 1798476049
+  },
+  {
+   "asin": "B0G3GF7FK2",
+   "name": "NeeDoh Teenie Fuzz Ball 4 Pack",
+   "group": "needoh",
+   "at": 1798475842
+  },
+  {
+   "asin": "B0BQZFVJTB",
+   "name": "NeeDoh Nice Cube - Pack of 1",
+   "group": "needoh",
+   "at": 1798475553
+  },
   {
    "asin": "B0HGX6QP85",
    "name": "Clickeez Series 4 Color Pop 5-Pack",
@@ -332,36 +362,6 @@
    "name": "NeeDoh Cool Kitten Teenie Needoh 4 Pack",
    "group": "needoh",
    "at": 1798377861
-  },
-  {
-   "asin": "B0HGX7CQP4",
-   "name": "Clickeez Series 4 Color Pop Keyboard Mega Pack",
-   "group": "Clickeez",
-   "at": 1798377852
-  },
-  {
-   "asin": "B0BQZFFZJZ",
-   "name": "Needoh Panic Pete",
-   "group": "needoh",
-   "at": 1798377454
-  },
-  {
-   "asin": "B0G3GFQTFZ",
-   "name": "NeeDoh Swirl Nice Berg",
-   "group": "needoh",
-   "at": 1798377302
-  },
-  {
-   "asin": "B0G3GMXY8V",
-   "name": "NeeDoh Squeezza",
-   "group": "needoh",
-   "at": 1798375730
-  },
-  {
-   "asin": "B0HGX6QP85",
-   "name": "Clickeez Series 4 Color Pop 5-Pack",
-   "group": "Clickeez",
-   "at": 1798375644
   }
  ]
 }
