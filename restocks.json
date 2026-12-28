@@ -1,8 +1,14 @@
 {
- "updated": 1798425945,
+ "updated": 1798428468,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0HGX6QP85",
+   "name": "Clickeez Series 4 Color Pop 5-Pack",
+   "group": "Clickeez",
+   "at": 1798417613
+  },
   {
    "asin": "B0DV4BFJBY",
    "name": "NeeDoh Nice Cube Glow (Assorted)",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Teenie 10-Pack",
    "group": "needoh",
    "at": 1798315012
-  },
-  {
-   "asin": "B0D9ZVQKTN",
-   "name": "NeeDoh Sugar Skull Cool Cats",
-   "group": "needoh",
-   "at": 1798314439
   }
  ]
 }
