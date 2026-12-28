@@ -1,8 +1,14 @@
 {
- "updated": 1798495774,
+ "updated": 1798497578,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0HBK9C59J",
+   "name": "Smushers Slow Rising Squishy Faces 2 Pack (B0HBK9C59J)",
+   "group": "RMS Squishy",
+   "at": 1798486759
+  },
   {
    "asin": "B0D6D6TPQL",
    "name": "NeeDoh Dream Drop (B0D6D6TPQL)",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Nice Cube - Pack of 1",
    "group": "needoh",
    "at": 1798394147
-  },
-  {
-   "asin": "B0G3GKTS46",
-   "name": "NeeDoh Color Change Cube",
-   "group": "needoh",
-   "at": 1798392815
   }
  ]
 }
