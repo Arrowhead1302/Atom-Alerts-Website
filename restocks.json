@@ -1,8 +1,14 @@
 {
- "updated": 1798432076,
+ "updated": 1798434588,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0HNTP8CQF",
+   "name": "ORB Curiosities Juicy Crew Smushers Fruit 2 Pack (B0HNTP8CQF)",
+   "group": "RMS Squishy",
+   "at": 1798423758
+  },
   {
    "asin": "B0GD9N7J9F",
    "name": "Clickeez Series 3 12 Pack (B0GD9N7J9F)",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Blue Green",
    "group": "needoh",
    "at": 1798316615
-  },
-  {
-   "asin": "B0GD9N7J9F",
-   "name": "Clickeez Series 3 12 Pack (B0GD9N7J9F)",
-   "group": "Clickeez",
-   "at": 1798316214
   }
  ]
 }
