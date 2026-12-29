@@ -1,8 +1,14 @@
 {
- "updated": 1798523544,
+ "updated": 1798527389,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0HBK9C59J",
+   "name": "Smushers Slow Rising Squishy Faces 2 Pack (B0HBK9C59J)",
+   "group": "RMS Squishy",
+   "at": 1798516488
+  },
   {
    "asin": "B0GRSZ5TDC",
    "name": "NeeDoh Teenie Color Change 4pk",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Teenie Cool Cat 3pk",
    "group": "needoh",
    "at": 1798426374
-  },
-  {
-   "asin": "B0HGX7CQP4",
-   "name": "Clickeez Series 4 Color Pop Keyboard Mega Pack",
-   "group": "Clickeez",
-   "at": 1798424600
   }
  ]
 }
