@@ -1,8 +1,14 @@
 {
- "updated": 1798561062,
+ "updated": 1798562867,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0BQZFFZJZ",
+   "name": "Needoh Panic Pete",
+   "group": "needoh",
+   "at": 1798551748
+  },
   {
    "asin": "B07KRL5KF8",
    "name": "NeeDoh Brand Original Super",
@@ -356,12 +362,6 @@
    "name": "Clickeez Series 4 Color Pop 5-Pack",
    "group": "Clickeez",
    "at": 1798473976
-  },
-  {
-   "asin": "B0DTY5228W",
-   "name": "Charizard ex Special Collection",
-   "group": "Pokemon",
-   "at": 1798473252
   }
  ]
 }
