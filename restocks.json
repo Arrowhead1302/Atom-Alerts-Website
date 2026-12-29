@@ -1,8 +1,14 @@
 {
- "updated": 1798559257,
+ "updated": 1798561062,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B07KRL5KF8",
+   "name": "NeeDoh Brand Original Super",
+   "group": "needoh",
+   "at": 1798550208
+  },
   {
    "asin": "B0HGX6QP85",
    "name": "Clickeez Series 4 Color Pop 5-Pack",
@@ -356,12 +362,6 @@
    "name": "Charizard ex Special Collection",
    "group": "Pokemon",
    "at": 1798473252
-  },
-  {
-   "asin": "B0DV4BFJBY",
-   "name": "NeeDoh Nice Cube Glow (Assorted)",
-   "group": "needoh",
-   "at": 1798472109
   }
  ]
 }
