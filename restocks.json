@@ -1,8 +1,14 @@
 {
- "updated": 1798576218,
+ "updated": 1798578744,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0GD9N7J9F",
+   "name": "Clickeez Series 3 12 Pack (B0GD9N7J9F)",
+   "group": "Clickeez",
+   "at": 1798567840
+  },
   {
    "asin": "B0C6WZTWZ6",
    "name": "NeeDoh Teenie Cool Cat 3pk",
@@ -356,12 +362,6 @@
    "name": "Charizard ex Special Collection",
    "group": "Pokemon",
    "at": 1798496830
-  },
-  {
-   "asin": "B0HBKQ7S84",
-   "name": "Smushers Slow Rising Squishy Faces 2 Pack (B0HBKQ7S84)",
-   "group": "RMS Squishy",
-   "at": 1798489464
   }
  ]
 }
