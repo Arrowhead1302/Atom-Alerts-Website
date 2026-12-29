@@ -1,8 +1,14 @@
 {
- "updated": 1798534727,
+ "updated": 1798536531,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B07KRL5KF8",
+   "name": "NeeDoh Brand Original Super",
+   "group": "needoh",
+   "at": 1798524344
+  },
   {
    "asin": "B0HGX6QP85",
    "name": "Clickeez Series 4 Color Pop 5-Pack",
@@ -356,12 +362,6 @@
    "name": "Smushers Slow Rising Squishy Faces 2 Pack (B0HBKCPQYJ)",
    "group": "RMS Squishy",
    "at": 1798433577
-  },
-  {
-   "asin": "B0HBKQ7S84",
-   "name": "Smushers Slow Rising Squishy Faces 2 Pack (B0HBKQ7S84)",
-   "group": "RMS Squishy",
-   "at": 1798433552
   }
  ]
 }
