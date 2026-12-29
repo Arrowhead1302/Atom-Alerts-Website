@@ -1,8 +1,14 @@
 {
- "updated": 1798501186,
+ "updated": 1798507671,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0DTY5228W",
+   "name": "Charizard ex Special Collection",
+   "group": "Pokemon",
+   "at": 1798496830
+  },
   {
    "asin": "B0HBKQ7S84",
    "name": "Smushers Slow Rising Squishy Faces 2 Pack (B0HBKQ7S84)",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Squeezza",
    "group": "needoh",
    "at": 1798398851
-  },
-  {
-   "asin": "B0GD9N7J9F",
-   "name": "Clickeez Series 3 12 Pack (B0GD9N7J9F)",
-   "group": "Clickeez",
-   "at": 1798397567
   }
  ]
 }
