@@ -1,8 +1,14 @@
 {
- "updated": 1798557451,
+ "updated": 1798559257,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0HGX6QP85",
+   "name": "Clickeez Series 4 Color Pop 5-Pack",
+   "group": "Clickeez",
+   "at": 1798548325
+  },
   {
    "asin": "B0G3GKTS46",
    "name": "NeeDoh Color Change Cube",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Nice Cube Glow (Assorted)",
    "group": "needoh",
    "at": 1798472109
-  },
-  {
-   "asin": "B0G3GMXY8V",
-   "name": "NeeDoh Squeezza",
-   "group": "needoh",
-   "at": 1798469355
   }
  ]
 }
