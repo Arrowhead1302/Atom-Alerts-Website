@@ -1,8 +1,26 @@
 {
- "updated": 1798536531,
+ "updated": 1798538336,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0D6D6TPQL",
+   "name": "NeeDoh Dream Drop (B0D6D6TPQL)",
+   "group": "needoh",
+   "at": 1798526542
+  },
+  {
+   "asin": "B0B2HN96TZ",
+   "name": "NeeDoh Gummy Bear (Assorted)",
+   "group": "needoh",
+   "at": 1798526343
+  },
+  {
+   "asin": "B0BQZFFZJZ",
+   "name": "Needoh Panic Pete",
+   "group": "needoh",
+   "at": 1798526242
+  },
   {
    "asin": "B07KRL5KF8",
    "name": "NeeDoh Brand Original Super",
@@ -344,24 +362,6 @@
    "name": "NeeDoh Squeezza",
    "group": "needoh",
    "at": 1798438814
-  },
-  {
-   "asin": "B0HBKBJ83Z",
-   "name": "Smushers Slow Rising Squishy Faces 2 Pack (B0HBKBJ83Z)",
-   "group": "RMS Squishy",
-   "at": 1798433714
-  },
-  {
-   "asin": "B0FQP3YQ47",
-   "name": "Q4 Pokeball Tins",
-   "group": "Pokemon",
-   "at": 1798433648
-  },
-  {
-   "asin": "B0HBKCPQYJ",
-   "name": "Smushers Slow Rising Squishy Faces 2 Pack (B0HBKCPQYJ)",
-   "group": "RMS Squishy",
-   "at": 1798433577
   }
  ]
 }
