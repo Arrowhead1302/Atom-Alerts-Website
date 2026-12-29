@@ -1,8 +1,14 @@
 {
- "updated": 1798516692,
+ "updated": 1798518856,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0DR3JPPTX",
+   "name": "NeeDoh Fuzz Ball Flower Power",
+   "group": "needoh",
+   "at": 1798507960
+  },
   {
    "asin": "B0G3GFQTFZ",
    "name": "NeeDoh Swirl Nice Berg",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Nice Cube - Pack of 1",
    "group": "needoh",
    "at": 1798417855
-  },
-  {
-   "asin": "B0HGX6QP85",
-   "name": "Clickeez Series 4 Color Pop 5-Pack",
-   "group": "Clickeez",
-   "at": 1798417613
   }
  ]
 }
