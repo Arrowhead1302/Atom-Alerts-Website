@@ -1,8 +1,14 @@
 {
- "updated": 1798634884,
+ "updated": 1798636688,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0G3GKNMKP",
+   "name": "NeeDoh Wild Cats Fuzz Ball",
+   "group": "needoh",
+   "at": 1798624335
+  },
   {
    "asin": "B0GRSZ5TDC",
    "name": "NeeDoh Teenie Color Change 4pk",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Gumdrop - Pack of 1",
    "group": "needoh",
    "at": 1798541402
-  },
-  {
-   "asin": "B0DTY5228W",
-   "name": "Charizard ex Special Collection",
-   "group": "Pokemon",
-   "at": 1798540966
   }
  ]
 }
