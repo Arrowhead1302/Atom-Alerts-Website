@@ -1,8 +1,14 @@
 {
- "updated": 1798604108,
+ "updated": 1798605912,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0GPY41JGK",
+   "name": "NeeDoh Squishmas Advent Calendar",
+   "group": "needoh",
+   "at": 1798594288
+  },
   {
    "asin": "B0DTY5228W",
    "name": "Charizard ex Special Collection",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Color Change",
    "group": "needoh",
    "at": 1798518266
-  },
-  {
-   "asin": "B0C6WZTWZ6",
-   "name": "NeeDoh Teenie Cool Cat 3pk",
-   "group": "needoh",
-   "at": 1798518121
   }
  ]
 }
