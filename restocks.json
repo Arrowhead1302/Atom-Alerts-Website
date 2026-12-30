@@ -1,8 +1,26 @@
 {
- "updated": 1798611326,
+ "updated": 1798613130,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0B4HVVN8B",
+   "name": "NeeDoh Funky Pups",
+   "group": "needoh",
+   "at": 1798602287
+  },
+  {
+   "asin": "B0GRSZ5TDC",
+   "name": "NeeDoh Teenie Color Change 4pk",
+   "group": "needoh",
+   "at": 1798601886
+  },
+  {
+   "asin": "B0G3GCVSV7",
+   "name": "NeeDoh Hot Shot Teenie NeeDoh 4 Pack",
+   "group": "needoh",
+   "at": 1798601598
+  },
   {
    "asin": "B0C6WZW8RQ",
    "name": "NeeDoh Ripples Super",
@@ -344,24 +362,6 @@
    "name": "Needoh Panic Pete",
    "group": "needoh",
    "at": 1798526242
-  },
-  {
-   "asin": "B07KRL5KF8",
-   "name": "NeeDoh Brand Original Super",
-   "group": "needoh",
-   "at": 1798524344
-  },
-  {
-   "asin": "B0HGX6QP85",
-   "name": "Clickeez Series 4 Color Pop 5-Pack",
-   "group": "Clickeez",
-   "at": 1798522986
-  },
-  {
-   "asin": "B0G3GF7FK2",
-   "name": "NeeDoh Teenie Fuzz Ball 4 Pack",
-   "group": "needoh",
-   "at": 1798522645
   }
  ]
 }
