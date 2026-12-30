@@ -1,8 +1,14 @@
 {
- "updated": 1798607717,
+ "updated": 1798609522,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0B2HN96TZ",
+   "name": "NeeDoh Gummy Bear (Assorted)",
+   "group": "needoh",
+   "at": 1798597128
+  },
   {
    "asin": "B0HGX6QP85",
    "name": "Clickeez Series 4 Color Pop 5-Pack",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Gumdrop - Pack of 1",
    "group": "needoh",
    "at": 1798519800
-  },
-  {
-   "asin": "B0DTY5228W",
-   "name": "Charizard ex Special Collection",
-   "group": "Pokemon",
-   "at": 1798519014
   }
  ]
 }
