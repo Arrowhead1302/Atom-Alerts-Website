@@ -1,8 +1,26 @@
 {
- "updated": 1798630316,
+ "updated": 1798632120,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0G3GKTS46",
+   "name": "NeeDoh Color Change Cube",
+   "group": "needoh",
+   "at": 1798620635
+  },
+  {
+   "asin": "B0DR3JPPTX",
+   "name": "NeeDoh Fuzz Ball Flower Power",
+   "group": "needoh",
+   "at": 1798619853
+  },
+  {
+   "asin": "B0HBK9C59J",
+   "name": "Smushers Slow Rising Squishy Faces 2 Pack (B0HBK9C59J)",
+   "group": "RMS Squishy",
+   "at": 1798619617
+  },
   {
    "asin": "B0HBKQ7S84",
    "name": "Smushers Slow Rising Squishy Faces 2 Pack (B0HBKQ7S84)",
@@ -344,24 +362,6 @@
    "name": "NeeDoh Color Change",
    "group": "needoh",
    "at": 1798539895
-  },
-  {
-   "asin": "B076FGVCRH",
-   "name": "NeeDoh Multi Color",
-   "group": "needoh",
-   "at": 1798533829
-  },
-  {
-   "asin": "B0HH8WK4M9",
-   "name": "Smushers Slow Rising Squishy Faces 2 Pack (B0HH8WK4M9)",
-   "group": "RMS Squishy",
-   "at": 1798533827
-  },
-  {
-   "asin": "B0FH7NNQWQ",
-   "name": "NeeDoh Groovy Glob Orange",
-   "group": "needoh",
-   "at": 1798533669
   }
  ]
 }
