@@ -1,8 +1,14 @@
 {
- "updated": 1798670600,
+ "updated": 1798673004,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0G3GF7FK2",
+   "name": "NeeDoh Teenie Fuzz Ball 4 Pack",
+   "group": "needoh",
+   "at": 1798662140
+  },
   {
    "asin": "B0HGX7CQP4",
    "name": "Clickeez Series 4 Color Pop Keyboard Mega Pack",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Good Vibes Only",
    "group": "needoh",
    "at": 1798578862
-  },
-  {
-   "asin": "B0GRSZ5TDC",
-   "name": "NeeDoh Teenie Color Change 4pk",
-   "group": "needoh",
-   "at": 1798578596
   }
  ]
 }
