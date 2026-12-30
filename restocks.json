@@ -1,8 +1,14 @@
 {
- "updated": 1798645710,
+ "updated": 1798650756,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0GPY41JGK",
+   "name": "NeeDoh Squishmas Advent Calendar",
+   "group": "needoh",
+   "at": 1798639868
+  },
   {
    "asin": "B0G3GF7FK2",
    "name": "NeeDoh Teenie Fuzz Ball 4 Pack",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Fuzz Ball Flower Power",
    "group": "needoh",
    "at": 1798554520
-  },
-  {
-   "asin": "B0BQZFFZJZ",
-   "name": "Needoh Panic Pete",
-   "group": "needoh",
-   "at": 1798551748
   }
  ]
 }
