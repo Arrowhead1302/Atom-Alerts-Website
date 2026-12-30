@@ -1,8 +1,14 @@
 {
- "updated": 1798621667,
+ "updated": 1798623472,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0C6X7XSZC",
+   "name": "NeeDoh Teenie Funky Pups 3pk",
+   "group": "needoh",
+   "at": 1798611841
+  },
   {
    "asin": "B07KRL5KF8",
    "name": "NeeDoh Brand Original Super",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Funky Pups",
    "group": "needoh",
    "at": 1798533392
-  },
-  {
-   "asin": "B0DVZRP9MR",
-   "name": "NeeDoh Good Vibes Only",
-   "group": "needoh",
-   "at": 1798532964
   }
  ]
 }
