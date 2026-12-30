@@ -1,8 +1,44 @@
 {
- "updated": 1798589073,
+ "updated": 1798590878,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0G3GCVSV7",
+   "name": "NeeDoh Hot Shot Teenie NeeDoh 4 Pack",
+   "group": "needoh",
+   "at": 1798579935
+  },
+  {
+   "asin": "B0GFGSS22C",
+   "name": "Clickeez Series 3 12-Pack",
+   "group": "Clickeez",
+   "at": 1798579595
+  },
+  {
+   "asin": "B0HGX7CQP4",
+   "name": "Clickeez Series 4 Color Pop Keyboard Mega Pack",
+   "group": "Clickeez",
+   "at": 1798579114
+  },
+  {
+   "asin": "B0DVZRP9MR",
+   "name": "NeeDoh Good Vibes Only",
+   "group": "needoh",
+   "at": 1798578862
+  },
+  {
+   "asin": "B0GRSZ5TDC",
+   "name": "NeeDoh Teenie Color Change 4pk",
+   "group": "needoh",
+   "at": 1798578596
+  },
+  {
+   "asin": "B0D6D6TPQL",
+   "name": "NeeDoh Dream Drop (B0D6D6TPQL)",
+   "group": "needoh",
+   "at": 1798578576
+  },
   {
    "asin": "B0BQZFFZJZ",
    "name": "Needoh Panic Pete",
@@ -326,42 +362,6 @@
    "name": "Clickeez Series 3 12 Pack (B0GD9N7J9F)",
    "group": "Clickeez",
    "at": 1798502807
-  },
-  {
-   "asin": "B0G3GCVSV7",
-   "name": "NeeDoh Hot Shot Teenie NeeDoh 4 Pack",
-   "group": "needoh",
-   "at": 1798502172
-  },
-  {
-   "asin": "B076FGVCRH",
-   "name": "NeeDoh Multi Color",
-   "group": "needoh",
-   "at": 1798500876
-  },
-  {
-   "asin": "B0B2HN96TZ",
-   "name": "NeeDoh Gummy Bear (Assorted)",
-   "group": "needoh",
-   "at": 1798500540
-  },
-  {
-   "asin": "B0GPY41JGK",
-   "name": "NeeDoh Squishmas Advent Calendar",
-   "group": "needoh",
-   "at": 1798500515
-  },
-  {
-   "asin": "B0HGX6QP85",
-   "name": "Clickeez Series 4 Color Pop 5-Pack",
-   "group": "Clickeez",
-   "at": 1798500023
-  },
-  {
-   "asin": "B0C6XBP4CW",
-   "name": "NeeDoh Gumdrop - Pack of 1",
-   "group": "needoh",
-   "at": 1798498139
   }
  ]
 }
