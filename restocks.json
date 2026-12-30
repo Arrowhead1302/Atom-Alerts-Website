@@ -1,8 +1,20 @@
 {
- "updated": 1798605912,
+ "updated": 1798607717,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0HGX6QP85",
+   "name": "Clickeez Series 4 Color Pop 5-Pack",
+   "group": "Clickeez",
+   "at": 1798595843
+  },
+  {
+   "asin": "B0HNTX3DCJ",
+   "name": "Smushers Fruit 2 Pack",
+   "group": "RMS Squishy",
+   "at": 1798595428
+  },
   {
    "asin": "B0GPY41JGK",
    "name": "NeeDoh Squishmas Advent Calendar",
@@ -350,18 +362,6 @@
    "name": "Charizard ex Special Collection",
    "group": "Pokemon",
    "at": 1798519014
-  },
-  {
-   "asin": "B0D9ZVQKTN",
-   "name": "NeeDoh Sugar Skull Cool Cats",
-   "group": "needoh",
-   "at": 1798518522
-  },
-  {
-   "asin": "B07XLDRB2S",
-   "name": "NeeDoh Color Change",
-   "group": "needoh",
-   "at": 1798518266
   }
  ]
 }
