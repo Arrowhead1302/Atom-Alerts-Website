@@ -1,8 +1,20 @@
 {
- "updated": 1798616739,
+ "updated": 1798618543,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0G3GF7FK2",
+   "name": "NeeDoh Teenie Fuzz Ball 4 Pack",
+   "group": "needoh",
+   "at": 1798607671
+  },
+  {
+   "asin": "B0C6XBP4CW",
+   "name": "NeeDoh Gumdrop - Pack of 1",
+   "group": "needoh",
+   "at": 1798606403
+  },
   {
    "asin": "B0G3GL47H2",
    "name": "NeeDoh Teenie Swirl 4 Pack",
@@ -350,18 +362,6 @@
    "name": "Clickeez Series 3 12 Pack (B0GD9N7J9F)",
    "group": "Clickeez",
    "at": 1798531462
-  },
-  {
-   "asin": "B0DR3JPPTX",
-   "name": "NeeDoh Fuzz Ball Flower Power",
-   "group": "needoh",
-   "at": 1798531229
-  },
-  {
-   "asin": "B0HGX7CQP4",
-   "name": "Clickeez Series 4 Color Pop Keyboard Mega Pack",
-   "group": "Clickeez",
-   "at": 1798530596
   }
  ]
 }
