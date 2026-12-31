@@ -1,8 +1,26 @@
 {
- "updated": 1798685635,
+ "updated": 1798687439,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0DR3H6G51",
+   "name": "NeeDoh Fuzz Ball Wonder Waves",
+   "group": "needoh",
+   "at": 1798676142
+  },
+  {
+   "asin": "B0D9ZVQKTN",
+   "name": "NeeDoh Sugar Skull Cool Cats",
+   "group": "needoh",
+   "at": 1798675617
+  },
+  {
+   "asin": "B0G3GCVSV7",
+   "name": "NeeDoh Hot Shot Teenie NeeDoh 4 Pack",
+   "group": "needoh",
+   "at": 1798675110
+  },
   {
    "asin": "B0DV49SQ71",
    "name": "NeeDoh SplootSplat -The Splat That Sploots",
@@ -344,24 +362,6 @@
    "name": "Clickeez Series 4 Color Pop 5-Pack",
    "group": "Clickeez",
    "at": 1798595843
-  },
-  {
-   "asin": "B0HNTX3DCJ",
-   "name": "Smushers Fruit 2 Pack",
-   "group": "RMS Squishy",
-   "at": 1798595428
-  },
-  {
-   "asin": "B0GPY41JGK",
-   "name": "NeeDoh Squishmas Advent Calendar",
-   "group": "needoh",
-   "at": 1798594288
-  },
-  {
-   "asin": "B0DTY5228W",
-   "name": "Charizard ex Special Collection",
-   "group": "Pokemon",
-   "at": 1798593164
   }
  ]
 }
