@@ -1,8 +1,14 @@
 {
- "updated": 1798754680,
+ "updated": 1798756485,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0BQZFFZJZ",
+   "name": "Needoh Panic Pete",
+   "group": "needoh",
+   "at": 1798744618
+  },
   {
    "asin": "B0FH7NGBM4",
    "name": "NeeDoh Groovy Glob Purple",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Swirl Nice Berg",
    "group": "needoh",
    "at": 1798691223
-  },
-  {
-   "asin": "B0C6WZTWZ6",
-   "name": "NeeDoh Teenie Cool Cat 3pk",
-   "group": "needoh",
-   "at": 1798689842
   }
  ]
 }
