@@ -1,8 +1,32 @@
 {
- "updated": 1798689243,
+ "updated": 1798691047,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0G3GL47H2",
+   "name": "NeeDoh Teenie Swirl 4 Pack",
+   "group": "needoh",
+   "at": 1798679621
+  },
+  {
+   "asin": "B0G3GJJHHK",
+   "name": "NeeDoh Super Fuzzball",
+   "group": "needoh",
+   "at": 1798678788
+  },
+  {
+   "asin": "B0BQZFFZJZ",
+   "name": "Needoh Panic Pete",
+   "group": "needoh",
+   "at": 1798678632
+  },
+  {
+   "asin": "B0FH7NGBM4",
+   "name": "NeeDoh Groovy Glob Purple",
+   "group": "needoh",
+   "at": 1798678612
+  },
   {
    "asin": "B0HBK9C59J",
    "name": "Smushers Slow Rising Squishy Faces 2 Pack (B0HBK9C59J)",
@@ -338,30 +362,6 @@
    "name": "NeeDoh Teenie Swirl 4 Pack",
    "group": "needoh",
    "at": 1798605449
-  },
-  {
-   "asin": "B07XLDRB2S",
-   "name": "NeeDoh Color Change",
-   "group": "needoh",
-   "at": 1798605375
-  },
-  {
-   "asin": "B0C6WZTWZ6",
-   "name": "NeeDoh Teenie Cool Cat 3pk",
-   "group": "needoh",
-   "at": 1798605245
-  },
-  {
-   "asin": "B0BQZDQN6Q",
-   "name": "NeeDoh Super Cool Cat",
-   "group": "needoh",
-   "at": 1798604087
-  },
-  {
-   "asin": "B0B4HVVN8B",
-   "name": "NeeDoh Funky Pups",
-   "group": "needoh",
-   "at": 1798602287
   }
  ]
 }
