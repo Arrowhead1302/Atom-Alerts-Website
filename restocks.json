@@ -1,8 +1,14 @@
 {
- "updated": 1798739649,
+ "updated": 1798741453,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0DVZRP9MR",
+   "name": "NeeDoh Good Vibes Only",
+   "group": "needoh",
+   "at": 1798730419
+  },
   {
    "asin": "B0FH7PXPKK",
    "name": "NeeDoh Groovy Glob Pink",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Wild Cats Fuzz Ball",
    "group": "needoh",
    "at": 1798680821
-  },
-  {
-   "asin": "B0DV4BD3H2",
-   "name": "NeeDoh Nice Cube Swirl (Assorted)",
-   "group": "needoh",
-   "at": 1798680739
   }
  ]
 }
