@@ -1,8 +1,26 @@
 {
- "updated": 1798712702,
+ "updated": 1798714508,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0G3GH9L8B",
+   "name": "NeeDoh Cool Kitten Teenie Needoh 4 Pack",
+   "group": "needoh",
+   "at": 1798703176
+  },
+  {
+   "asin": "B0FH7N6XQD",
+   "name": "NeeDoh Groovy Glob Green",
+   "group": "needoh",
+   "at": 1798702594
+  },
+  {
+   "asin": "B0D9ZVQKTN",
+   "name": "NeeDoh Sugar Skull Cool Cats",
+   "group": "needoh",
+   "at": 1798702337
+  },
   {
    "asin": "B0HGX7CQP4",
    "name": "Clickeez Series 4 Color Pop Keyboard Mega Pack",
@@ -344,24 +362,6 @@
    "name": "NeeDoh Hot Shot Teenie NeeDoh 4 Pack",
    "group": "needoh",
    "at": 1798653209
-  },
-  {
-   "asin": "B0C6XBP4CW",
-   "name": "NeeDoh Gumdrop - Pack of 1",
-   "group": "needoh",
-   "at": 1798649783
-  },
-  {
-   "asin": "B0DR3JPPTX",
-   "name": "NeeDoh Fuzz Ball Flower Power",
-   "group": "needoh",
-   "at": 1798648889
-  },
-  {
-   "asin": "B07XLDRB2S",
-   "name": "NeeDoh Color Change",
-   "group": "needoh",
-   "at": 1798648668
   }
  ]
 }
