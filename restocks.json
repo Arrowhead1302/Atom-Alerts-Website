@@ -1,8 +1,14 @@
 {
- "updated": 1798700070,
+ "updated": 1798701874,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0C6WZTWZ6",
+   "name": "NeeDoh Teenie Cool Cat 3pk",
+   "group": "needoh",
+   "at": 1798689842
+  },
   {
    "asin": "B0B4HVVN8B",
    "name": "NeeDoh Funky Pups",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Teenie Fuzz Ball 4 Pack",
    "group": "needoh",
    "at": 1798633380
-  },
-  {
-   "asin": "B07KRL5KF8",
-   "name": "NeeDoh Brand Original Super",
-   "group": "needoh",
-   "at": 1798632658
   }
  ]
 }
