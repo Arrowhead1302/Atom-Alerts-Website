@@ -1,8 +1,20 @@
 {
- "updated": 1798727016,
+ "updated": 1798728820,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0GRSZ5TDC",
+   "name": "NeeDoh Teenie Color Change 4pk",
+   "group": "needoh",
+   "at": 1798717727
+  },
+  {
+   "asin": "B0HGX6QP85",
+   "name": "Clickeez Series 4 Color Pop 5-Pack",
+   "group": "Clickeez",
+   "at": 1798716965
+  },
   {
    "asin": "B0DR3JPPTX",
    "name": "NeeDoh Fuzz Ball Flower Power",
@@ -350,18 +362,6 @@
    "name": "NeeDoh Teenie Color Change 4pk",
    "group": "needoh",
    "at": 1798673840
-  },
-  {
-   "asin": "B0C6XBP4CW",
-   "name": "NeeDoh Gumdrop - Pack of 1",
-   "group": "needoh",
-   "at": 1798671391
-  },
-  {
-   "asin": "B0DR3JPPTX",
-   "name": "NeeDoh Fuzz Ball Flower Power",
-   "group": "needoh",
-   "at": 1798670874
   }
  ]
 }
