@@ -1,8 +1,14 @@
 {
- "updated": 1798743978,
+ "updated": 1798745783,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0C6WZTWZ6",
+   "name": "NeeDoh Teenie Cool Cat 3pk",
+   "group": "needoh",
+   "at": 1798733456
+  },
   {
    "asin": "B0G3GKNMKP",
    "name": "NeeDoh Wild Cats Fuzz Ball",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Cool Kitten Teenie Needoh 4 Pack",
    "group": "needoh",
    "at": 1798681181
-  },
-  {
-   "asin": "B0FH7N6XQD",
-   "name": "NeeDoh Groovy Glob Green",
-   "group": "needoh",
-   "at": 1798680914
   }
  ]
 }
