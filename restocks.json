@@ -1,8 +1,26 @@
 {
- "updated": 1798737843,
+ "updated": 1798739649,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0FH7PXPKK",
+   "name": "NeeDoh Groovy Glob Pink",
+   "group": "needoh",
+   "at": 1798728393
+  },
+  {
+   "asin": "B0G3GF7FK2",
+   "name": "NeeDoh Teenie Fuzz Ball 4 Pack",
+   "group": "needoh",
+   "at": 1798727822
+  },
+  {
+   "asin": "B0G3GKTS46",
+   "name": "NeeDoh Color Change Cube",
+   "group": "needoh",
+   "at": 1798727788
+  },
   {
    "asin": "B0G3GH9L8B",
    "name": "NeeDoh Cool Kitten Teenie Needoh 4 Pack",
@@ -344,24 +362,6 @@
    "name": "NeeDoh Nice Cube Swirl (Assorted)",
    "group": "needoh",
    "at": 1798680739
-  },
-  {
-   "asin": "B0G3GL47H2",
-   "name": "NeeDoh Teenie Swirl 4 Pack",
-   "group": "needoh",
-   "at": 1798679621
-  },
-  {
-   "asin": "B0G3GJJHHK",
-   "name": "NeeDoh Super Fuzzball",
-   "group": "needoh",
-   "at": 1798678788
-  },
-  {
-   "asin": "B0BQZFFZJZ",
-   "name": "Needoh Panic Pete",
-   "group": "needoh",
-   "at": 1798678632
   }
  ]
 }
