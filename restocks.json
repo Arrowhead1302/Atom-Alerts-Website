@@ -1,8 +1,20 @@
 {
- "updated": 1798736038,
+ "updated": 1798737843,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0G3GH9L8B",
+   "name": "NeeDoh Cool Kitten Teenie Needoh 4 Pack",
+   "group": "needoh",
+   "at": 1798725626
+  },
+  {
+   "asin": "B0HBK9C59J",
+   "name": "Smushers Slow Rising Squishy Faces 2 Pack (B0HBK9C59J)",
+   "group": "RMS Squishy",
+   "at": 1798725599
+  },
   {
    "asin": "B0G3GJJHHK",
    "name": "NeeDoh Super Fuzzball",
@@ -350,18 +362,6 @@
    "name": "Needoh Panic Pete",
    "group": "needoh",
    "at": 1798678632
-  },
-  {
-   "asin": "B0FH7NGBM4",
-   "name": "NeeDoh Groovy Glob Purple",
-   "group": "needoh",
-   "at": 1798678612
-  },
-  {
-   "asin": "B0HBK9C59J",
-   "name": "Smushers Slow Rising Squishy Faces 2 Pack (B0HBK9C59J)",
-   "group": "RMS Squishy",
-   "at": 1798677863
   }
  ]
 }
