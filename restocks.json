@@ -1,8 +1,26 @@
 {
- "updated": 1798751071,
+ "updated": 1798752875,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0HBKQ7S84",
+   "name": "Smushers Slow Rising Squishy Faces 2 Pack (B0HBKQ7S84)",
+   "group": "RMS Squishy",
+   "at": 1798741938
+  },
+  {
+   "asin": "B0G3GCVSV7",
+   "name": "NeeDoh Hot Shot Teenie NeeDoh 4 Pack",
+   "group": "needoh",
+   "at": 1798741157
+  },
+  {
+   "asin": "B0G3GL47H2",
+   "name": "NeeDoh Teenie Swirl 4 Pack",
+   "group": "needoh",
+   "at": 1798741122
+  },
   {
    "asin": "B0GRSZ5TDC",
    "name": "NeeDoh Teenie Color Change 4pk",
@@ -344,24 +362,6 @@
    "name": "NeeDoh Mello Mallo",
    "group": "needoh",
    "at": 1798686950
-  },
-  {
-   "asin": "B0FH7PXPKK",
-   "name": "NeeDoh Groovy Glob Pink",
-   "group": "needoh",
-   "at": 1798685140
-  },
-  {
-   "asin": "B0G3GKTS46",
-   "name": "NeeDoh Color Change Cube",
-   "group": "needoh",
-   "at": 1798684456
-  },
-  {
-   "asin": "B0G3GF7FK2",
-   "name": "NeeDoh Teenie Fuzz Ball 4 Pack",
-   "group": "needoh",
-   "at": 1798684012
   }
  ]
 }
