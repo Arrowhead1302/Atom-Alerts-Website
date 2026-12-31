@@ -1,8 +1,44 @@
 {
- "updated": 1798687439,
+ "updated": 1798689243,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0HBK9C59J",
+   "name": "Smushers Slow Rising Squishy Faces 2 Pack (B0HBK9C59J)",
+   "group": "RMS Squishy",
+   "at": 1798677863
+  },
+  {
+   "asin": "B0BQZDQN6Q",
+   "name": "NeeDoh Super Cool Cat",
+   "group": "needoh",
+   "at": 1798677567
+  },
+  {
+   "asin": "B0HP3N8KKY",
+   "name": "151 Mini Tin 3",
+   "group": "Pokemon",
+   "at": 1798677542
+  },
+  {
+   "asin": "B0G3GMXY8V",
+   "name": "NeeDoh Squeezza",
+   "group": "needoh",
+   "at": 1798677301
+  },
+  {
+   "asin": "B07KRL5KF8",
+   "name": "NeeDoh Brand Original Super",
+   "group": "needoh",
+   "at": 1798676959
+  },
+  {
+   "asin": "B0FH7NNQWQ",
+   "name": "NeeDoh Groovy Glob Orange",
+   "group": "needoh",
+   "at": 1798676956
+  },
   {
    "asin": "B0DR3H6G51",
    "name": "NeeDoh Fuzz Ball Wonder Waves",
@@ -326,42 +362,6 @@
    "name": "NeeDoh Funky Pups",
    "group": "needoh",
    "at": 1798602287
-  },
-  {
-   "asin": "B0GRSZ5TDC",
-   "name": "NeeDoh Teenie Color Change 4pk",
-   "group": "needoh",
-   "at": 1798601886
-  },
-  {
-   "asin": "B0G3GCVSV7",
-   "name": "NeeDoh Hot Shot Teenie NeeDoh 4 Pack",
-   "group": "needoh",
-   "at": 1798601598
-  },
-  {
-   "asin": "B0C6WZW8RQ",
-   "name": "NeeDoh Ripples Super",
-   "group": "needoh",
-   "at": 1798600029
-  },
-  {
-   "asin": "B0BQZFFZJZ",
-   "name": "Needoh Panic Pete",
-   "group": "needoh",
-   "at": 1798599859
-  },
-  {
-   "asin": "B0B2HN96TZ",
-   "name": "NeeDoh Gummy Bear (Assorted)",
-   "group": "needoh",
-   "at": 1798597128
-  },
-  {
-   "asin": "B0HGX6QP85",
-   "name": "Clickeez Series 4 Color Pop 5-Pack",
-   "group": "Clickeez",
-   "at": 1798595843
   }
  ]
 }
