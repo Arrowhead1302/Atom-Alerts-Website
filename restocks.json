@@ -1,8 +1,26 @@
 {
- "updated": 1798716913,
+ "updated": 1798718717,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0F95K9CN6",
+   "name": "NeeDoh Teenie Fuzz Ball 3pk",
+   "group": "needoh",
+   "at": 1798707072
+  },
+  {
+   "asin": "B0FH7PXPKK",
+   "name": "NeeDoh Groovy Glob Pink",
+   "group": "needoh",
+   "at": 1798706782
+  },
+  {
+   "asin": "B0G3GKTS46",
+   "name": "NeeDoh Color Change Cube",
+   "group": "needoh",
+   "at": 1798706117
+  },
   {
    "asin": "B0G3GF7FK2",
    "name": "NeeDoh Teenie Fuzz Ball 4 Pack",
@@ -344,24 +362,6 @@
    "name": "NeeDoh Teenie Fuzz Ball 4 Pack",
    "group": "needoh",
    "at": 1798662140
-  },
-  {
-   "asin": "B0HGX7CQP4",
-   "name": "Clickeez Series 4 Color Pop Keyboard Mega Pack",
-   "group": "Clickeez",
-   "at": 1798659763
-  },
-  {
-   "asin": "B0G3GMXY8V",
-   "name": "NeeDoh Squeezza",
-   "group": "needoh",
-   "at": 1798654509
-  },
-  {
-   "asin": "B07KRL5KF8",
-   "name": "NeeDoh Brand Original Super",
-   "group": "needoh",
-   "at": 1798654324
   }
  ]
 }
