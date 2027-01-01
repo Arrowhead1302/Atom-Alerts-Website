@@ -1,8 +1,14 @@
 {
- "updated": 1798822866,
+ "updated": 1798826470,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0FH7PXPKK",
+   "name": "NeeDoh Groovy Glob Pink",
+   "group": "needoh",
+   "at": 1798815629
+  },
   {
    "asin": "B0FH7N6XQD",
    "name": "NeeDoh Groovy Glob Green",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Groovy Glob Pink",
    "group": "needoh",
    "at": 1798750278
-  },
-  {
-   "asin": "B0BQZDQN6Q",
-   "name": "NeeDoh Super Cool Cat",
-   "group": "needoh",
-   "at": 1798750053
   }
  ]
 }
