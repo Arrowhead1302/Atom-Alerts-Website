@@ -1,8 +1,14 @@
 {
- "updated": 1798842931,
+ "updated": 1798844735,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0FH7N6XQD",
+   "name": "NeeDoh Groovy Glob Green",
+   "group": "needoh",
+   "at": 1798832752
+  },
   {
    "asin": "B0HGX7CQP4",
    "name": "Clickeez Series 4 Color Pop Keyboard Mega Pack",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Teenie Color Change 4pk",
    "group": "needoh",
    "at": 1798762247
-  },
-  {
-   "asin": "B0C6WZTWZ6",
-   "name": "NeeDoh Teenie Cool Cat 3pk",
-   "group": "needoh",
-   "at": 1798761215
   }
  ]
 }
