@@ -1,8 +1,14 @@
 {
- "updated": 1798804716,
+ "updated": 1798806520,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0GPY41JGK",
+   "name": "NeeDoh Squishmas Advent Calendar",
+   "group": "needoh",
+   "at": 1798795378
+  },
   {
    "asin": "B0FH7PXPKK",
    "name": "NeeDoh Groovy Glob Pink",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Gumdrop - Pack of 1",
    "group": "needoh",
    "at": 1798736675
-  },
-  {
-   "asin": "B0DR3JPPTX",
-   "name": "NeeDoh Fuzz Ball Flower Power",
-   "group": "needoh",
-   "at": 1798736388
   }
  ]
 }
