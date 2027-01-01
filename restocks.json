@@ -1,8 +1,20 @@
 {
- "updated": 1798785715,
+ "updated": 1798787519,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0GPY1XRKP",
+   "name": "NeeDoh Funky Frights Squish-O-Ween Countdown (B0GPY1XRKP)",
+   "group": "needoh",
+   "at": 1798776603
+  },
+  {
+   "asin": "B0H4115893",
+   "name": "Needoh Melt My Heart",
+   "group": "needoh",
+   "at": 1798775970
+  },
   {
    "asin": "B0H3ZTMYTP",
    "name": "NeeDoh® Fuzzy Hugs Bears - Ages 3 and Up - 1 Bear Per Pack",
@@ -350,18 +362,6 @@
    "name": "NeeDoh Squeezza",
    "group": "needoh",
    "at": 1798721218
-  },
-  {
-   "asin": "B0BQZDQN6Q",
-   "name": "NeeDoh Super Cool Cat",
-   "group": "needoh",
-   "at": 1798721064
-  },
-  {
-   "asin": "B07KRL5KF8",
-   "name": "NeeDoh Brand Original Super",
-   "group": "needoh",
-   "at": 1798720956
   }
  ]
 }
