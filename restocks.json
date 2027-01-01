@@ -1,8 +1,14 @@
 {
- "updated": 1798806520,
+ "updated": 1798811444,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0GD9N7J9F",
+   "name": "Clickeez Series 3 12 Pack (B0GD9N7J9F)",
+   "group": "Clickeez",
+   "at": 1798800580
+  },
   {
    "asin": "B0GPY41JGK",
    "name": "NeeDoh Squishmas Advent Calendar",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Teenie Color Change 4pk",
    "group": "needoh",
    "at": 1798740198
-  },
-  {
-   "asin": "B0C6XBP4CW",
-   "name": "NeeDoh Gumdrop - Pack of 1",
-   "group": "needoh",
-   "at": 1798736675
   }
  ]
 }
