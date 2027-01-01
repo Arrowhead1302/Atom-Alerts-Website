@@ -1,8 +1,32 @@
 {
- "updated": 1798778499,
+ "updated": 1798780303,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0G3GH9L8B",
+   "name": "NeeDoh Cool Kitten Teenie Needoh 4 Pack",
+   "group": "needoh",
+   "at": 1798769257
+  },
+  {
+   "asin": "B0D9ZVQKTN",
+   "name": "NeeDoh Sugar Skull Cool Cats",
+   "group": "needoh",
+   "at": 1798768987
+  },
+  {
+   "asin": "B0HNTP8CQF",
+   "name": "ORB Curiosities Juicy Crew Smushers Fruit 2 Pack (B0HNTP8CQF)",
+   "group": "RMS Squishy",
+   "at": 1798768605
+  },
+  {
+   "asin": "B0G3GJJHHK",
+   "name": "NeeDoh Super Fuzzball",
+   "group": "needoh",
+   "at": 1798768521
+  },
   {
    "asin": "B0FH7N6XQD",
    "name": "NeeDoh Groovy Glob Green",
@@ -338,30 +362,6 @@
    "name": "NeeDoh Fuzz Ball Flower Power",
    "group": "needoh",
    "at": 1798714458
-  },
-  {
-   "asin": "B07XLDRB2S",
-   "name": "NeeDoh Color Change",
-   "group": "needoh",
-   "at": 1798714317
-  },
-  {
-   "asin": "B0DV4BD3H2",
-   "name": "NeeDoh Nice Cube Swirl (Assorted)",
-   "group": "needoh",
-   "at": 1798714130
-  },
-  {
-   "asin": "B0G3GFQTFZ",
-   "name": "NeeDoh Swirl Nice Berg",
-   "group": "needoh",
-   "at": 1798712978
-  },
-  {
-   "asin": "B0DV4BCCHV",
-   "name": "NeeDoh Mello Mallo",
-   "group": "needoh",
-   "at": 1798712378
   }
  ]
 }
