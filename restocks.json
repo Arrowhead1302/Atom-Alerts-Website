@@ -1,8 +1,26 @@
 {
- "updated": 1798833555,
+ "updated": 1798835358,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0C6XBP4CW",
+   "name": "NeeDoh Gumdrop - Pack of 1",
+   "group": "needoh",
+   "at": 1798823462
+  },
+  {
+   "asin": "B0GD9N7J9F",
+   "name": "Clickeez Series 3 12 Pack (B0GD9N7J9F)",
+   "group": "Clickeez",
+   "at": 1798823394
+  },
+  {
+   "asin": "B0DR3JPPTX",
+   "name": "NeeDoh Fuzz Ball Flower Power",
+   "group": "needoh",
+   "at": 1798823102
+  },
   {
    "asin": "B07XLDRB2S",
    "name": "NeeDoh Color Change",
@@ -344,24 +362,6 @@
    "name": "NeeDoh Color Change",
    "group": "needoh",
    "at": 1798757551
-  },
-  {
-   "asin": "B0HGX7CQP4",
-   "name": "Clickeez Series 4 Color Pop Keyboard Mega Pack",
-   "group": "Clickeez",
-   "at": 1798756781
-  },
-  {
-   "asin": "B0G3GKNMKP",
-   "name": "NeeDoh Wild Cats Fuzz Ball",
-   "group": "needoh",
-   "at": 1798754736
-  },
-  {
-   "asin": "B0GFGSS22C",
-   "name": "Clickeez Series 3 12-Pack",
-   "group": "Clickeez",
-   "at": 1798751742
   }
  ]
 }
