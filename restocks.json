@@ -1,8 +1,14 @@
 {
- "updated": 1798826470,
+ "updated": 1798833555,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B07XLDRB2S",
+   "name": "NeeDoh Color Change",
+   "group": "needoh",
+   "at": 1798822658
+  },
   {
    "asin": "B0FH7PXPKK",
    "name": "NeeDoh Groovy Glob Pink",
@@ -356,12 +362,6 @@
    "name": "Clickeez Series 3 12-Pack",
    "group": "Clickeez",
    "at": 1798751742
-  },
-  {
-   "asin": "B0FH7PXPKK",
-   "name": "NeeDoh Groovy Glob Pink",
-   "group": "needoh",
-   "at": 1798750278
   }
  ]
 }
