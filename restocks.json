@@ -1,8 +1,38 @@
 {
- "updated": 1798811444,
+ "updated": 1798813249,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0BQZFFZJZ",
+   "name": "Needoh Panic Pete",
+   "group": "needoh",
+   "at": 1798801909
+  },
+  {
+   "asin": "B0C6XBP4CW",
+   "name": "NeeDoh Gumdrop - Pack of 1",
+   "group": "needoh",
+   "at": 1798801699
+  },
+  {
+   "asin": "B0HGX6QP85",
+   "name": "Clickeez Series 4 Color Pop 5-Pack",
+   "group": "Clickeez",
+   "at": 1798801669
+  },
+  {
+   "asin": "B0DR3JPPTX",
+   "name": "NeeDoh Fuzz Ball Flower Power",
+   "group": "needoh",
+   "at": 1798801461
+  },
+  {
+   "asin": "B07XLDRB2S",
+   "name": "NeeDoh Color Change",
+   "group": "needoh",
+   "at": 1798800894
+  },
   {
    "asin": "B0GD9N7J9F",
    "name": "Clickeez Series 3 12 Pack (B0GD9N7J9F)",
@@ -332,36 +362,6 @@
    "name": "NeeDoh Fuzz Ball Wonder Waves",
    "group": "needoh",
    "at": 1798743576
-  },
-  {
-   "asin": "B0G3GMXY8V",
-   "name": "NeeDoh Squeezza",
-   "group": "needoh",
-   "at": 1798743115
-  },
-  {
-   "asin": "B0HBKQ7S84",
-   "name": "Smushers Slow Rising Squishy Faces 2 Pack (B0HBKQ7S84)",
-   "group": "RMS Squishy",
-   "at": 1798741938
-  },
-  {
-   "asin": "B0G3GCVSV7",
-   "name": "NeeDoh Hot Shot Teenie NeeDoh 4 Pack",
-   "group": "needoh",
-   "at": 1798741157
-  },
-  {
-   "asin": "B0G3GL47H2",
-   "name": "NeeDoh Teenie Swirl 4 Pack",
-   "group": "needoh",
-   "at": 1798741122
-  },
-  {
-   "asin": "B0GRSZ5TDC",
-   "name": "NeeDoh Teenie Color Change 4pk",
-   "group": "needoh",
-   "at": 1798740198
   }
  ]
 }
