@@ -1,8 +1,14 @@
 {
- "updated": 1798838723,
+ "updated": 1798841127,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0FH7NGBM4",
+   "name": "NeeDoh Groovy Glob Purple",
+   "group": "needoh",
+   "at": 1798830263
+  },
   {
    "asin": "B0DR3H6G51",
    "name": "NeeDoh Fuzz Ball Wonder Waves",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Gumdrop - Pack of 1",
    "group": "needoh",
    "at": 1798758426
-  },
-  {
-   "asin": "B0DR3JPPTX",
-   "name": "NeeDoh Fuzz Ball Flower Power",
-   "group": "needoh",
-   "at": 1798758077
   }
  ]
 }
