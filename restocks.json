@@ -1,8 +1,14 @@
 {
- "updated": 1798783911,
+ "updated": 1798785715,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0H3ZTMYTP",
+   "name": "NeeDoh® Fuzzy Hugs Bears - Ages 3 and Up - 1 Bear Per Pack",
+   "group": "needoh",
+   "at": 1798774012
+  },
   {
    "asin": "B0FH7PXPKK",
    "name": "NeeDoh Groovy Glob Pink",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Brand Original Super",
    "group": "needoh",
    "at": 1798720956
-  },
-  {
-   "asin": "B076FGVCRH",
-   "name": "NeeDoh Multi Color",
-   "group": "needoh",
-   "at": 1798719147
   }
  ]
 }
