@@ -1,8 +1,26 @@
 {
- "updated": 1798760094,
+ "updated": 1798761898,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0FH7PXPKK",
+   "name": "NeeDoh Groovy Glob Pink",
+   "group": "needoh",
+   "at": 1798750278
+  },
+  {
+   "asin": "B0BQZDQN6Q",
+   "name": "NeeDoh Super Cool Cat",
+   "group": "needoh",
+   "at": 1798750053
+  },
+  {
+   "asin": "B0G3GF7FK2",
+   "name": "NeeDoh Teenie Fuzz Ball 4 Pack",
+   "group": "needoh",
+   "at": 1798749692
+  },
   {
    "asin": "B0HBK9C59J",
    "name": "Smushers Slow Rising Squishy Faces 2 Pack (B0HBK9C59J)",
@@ -344,24 +362,6 @@
    "name": "NeeDoh Brand Original Super",
    "group": "needoh",
    "at": 1798698818
-  },
-  {
-   "asin": "B0DR3H6G51",
-   "name": "NeeDoh Fuzz Ball Wonder Waves",
-   "group": "needoh",
-   "at": 1798698127
-  },
-  {
-   "asin": "B0G3GCVSV7",
-   "name": "NeeDoh Hot Shot Teenie NeeDoh 4 Pack",
-   "group": "needoh",
-   "at": 1798696737
-  },
-  {
-   "asin": "B0GRSZ5TDC",
-   "name": "NeeDoh Teenie Color Change 4pk",
-   "group": "needoh",
-   "at": 1798695661
   }
  ]
 }
