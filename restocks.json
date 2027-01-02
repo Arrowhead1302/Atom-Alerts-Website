@@ -1,8 +1,14 @@
 {
- "updated": 1798892107,
+ "updated": 1798898592,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B07XLDRB2S",
+   "name": "NeeDoh Color Change",
+   "group": "needoh",
+   "at": 1798887779
+  },
   {
    "asin": "B0FH7PXPKK",
    "name": "NeeDoh Groovy Glob Pink",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Teenie Color Change 4pk",
    "group": "needoh",
    "at": 1798784542
-  },
-  {
-   "asin": "B0H411GC59",
-   "name": "NeeDoh® Sparkle Squish - Ages 3 and Up - 1 Heart Per Pack",
-   "group": "needoh",
-   "at": 1798783812
   }
  ]
 }
