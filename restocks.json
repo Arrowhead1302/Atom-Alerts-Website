@@ -1,8 +1,14 @@
 {
- "updated": 1798904485,
+ "updated": 1798906409,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0FH7NGBM4",
+   "name": "NeeDoh Groovy Glob Purple",
+   "group": "needoh",
+   "at": 1798895527
+  },
   {
    "asin": "B0HNTP8CQF",
    "name": "ORB Curiosities Juicy Crew Smushers Fruit 2 Pack (B0HNTP8CQF)",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Teenie Cool Cat 3pk",
    "group": "needoh",
    "at": 1798789331
-  },
-  {
-   "asin": "B0FH7N6XQD",
-   "name": "NeeDoh Groovy Glob Green",
-   "group": "needoh",
-   "at": 1798789324
   }
  ]
 }
