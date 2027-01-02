@@ -1,8 +1,14 @@
 {
- "updated": 1798878761,
+ "updated": 1798880565,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0HGX7CQP4",
+   "name": "Clickeez Series 4 Color Pop Keyboard Mega Pack",
+   "group": "Clickeez",
+   "at": 1798868660
+  },
   {
    "asin": "B0C6XBP4CW",
    "name": "NeeDoh Gumdrop - Pack of 1",
@@ -356,12 +362,6 @@
    "name": "NeeDoh® Fuzzy Hugs Bears - Ages 3 and Up - 1 Bear Per Pack",
    "group": "needoh",
    "at": 1798774012
-  },
-  {
-   "asin": "B0FH7PXPKK",
-   "name": "NeeDoh Groovy Glob Pink",
-   "group": "needoh",
-   "at": 1798772035
   }
  ]
 }
