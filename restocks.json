@@ -1,8 +1,20 @@
 {
- "updated": 1798886336,
+ "updated": 1798888140,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B07KRL5KF8",
+   "name": "NeeDoh Brand Original Super",
+   "group": "needoh",
+   "at": 1798877115
+  },
+  {
+   "asin": "B0FH7N6XQD",
+   "name": "NeeDoh Groovy Glob Green",
+   "group": "needoh",
+   "at": 1798876026
+  },
   {
    "asin": "B0GGRKG4L3",
    "name": "Clickeez Deluxe Keychain Series 3 Bubble Pops",
@@ -350,18 +362,6 @@
    "name": "NeeDoh Gumdrop - Pack of 1",
    "group": "needoh",
    "at": 1798780029
-  },
-  {
-   "asin": "B0DR3JPPTX",
-   "name": "NeeDoh Fuzz Ball Flower Power",
-   "group": "needoh",
-   "at": 1798779830
-  },
-  {
-   "asin": "B07XLDRB2S",
-   "name": "NeeDoh Color Change",
-   "group": "needoh",
-   "at": 1798779277
   }
  ]
 }
