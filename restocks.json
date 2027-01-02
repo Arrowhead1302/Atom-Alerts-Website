@@ -1,8 +1,14 @@
 {
- "updated": 1798884533,
+ "updated": 1798886336,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0GGRKG4L3",
+   "name": "Clickeez Deluxe Keychain Series 3 Bubble Pops",
+   "group": "Clickeez",
+   "at": 1798874581
+  },
   {
    "asin": "B0FH7NGBM4",
    "name": "NeeDoh Groovy Glob Purple",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Color Change",
    "group": "needoh",
    "at": 1798779277
-  },
-  {
-   "asin": "B0GD9N7J9F",
-   "name": "Clickeez Series 3 12 Pack (B0GD9N7J9F)",
-   "group": "Clickeez",
-   "at": 1798777776
   }
  ]
 }
