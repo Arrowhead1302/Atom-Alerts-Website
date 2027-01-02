@@ -1,8 +1,14 @@
 {
- "updated": 1798872149,
+ "updated": 1798873953,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0BQZDQN6Q",
+   "name": "NeeDoh Super Cool Cat",
+   "group": "needoh",
+   "at": 1798862137
+  },
   {
    "asin": "B0C6X7XSZC",
    "name": "NeeDoh Teenie Funky Pups 3pk",
@@ -356,12 +362,6 @@
    "name": "NeeDoh® Wonder Eggs - Ages 3 and Up - 1 Egg Per Pack",
    "group": "needoh",
    "at": 1798770823
-  },
-  {
-   "asin": "B0G3GH9L8B",
-   "name": "NeeDoh Cool Kitten Teenie Needoh 4 Pack",
-   "group": "needoh",
-   "at": 1798769257
   }
  ]
 }
