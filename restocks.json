@@ -1,8 +1,14 @@
 {
- "updated": 1798888140,
+ "updated": 1798890303,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0GPY41JGK",
+   "name": "NeeDoh Squishmas Advent Calendar",
+   "group": "needoh",
+   "at": 1798879474
+  },
   {
    "asin": "B07KRL5KF8",
    "name": "NeeDoh Brand Original Super",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Fuzz Ball Wonder Waves",
    "group": "needoh",
    "at": 1798782977
-  },
-  {
-   "asin": "B0C6XBP4CW",
-   "name": "NeeDoh Gumdrop - Pack of 1",
-   "group": "needoh",
-   "at": 1798780029
   }
  ]
 }
