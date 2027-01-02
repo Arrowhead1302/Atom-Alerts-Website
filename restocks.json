@@ -1,8 +1,20 @@
 {
- "updated": 1798910017,
+ "updated": 1798913261,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0GPY41JGK",
+   "name": "NeeDoh Squishmas Advent Calendar",
+   "group": "needoh",
+   "at": 1798902422
+  },
+  {
+   "asin": "B0FH7PXPKK",
+   "name": "NeeDoh Groovy Glob Pink",
+   "group": "needoh",
+   "at": 1798902404
+  },
   {
    "asin": "B07KRL5KF8",
    "name": "NeeDoh Brand Original Super",
@@ -350,18 +362,6 @@
    "name": "NeeDoh Color Change",
    "group": "needoh",
    "at": 1798800894
-  },
-  {
-   "asin": "B0GD9N7J9F",
-   "name": "Clickeez Series 3 12 Pack (B0GD9N7J9F)",
-   "group": "Clickeez",
-   "at": 1798800580
-  },
-  {
-   "asin": "B0GPY41JGK",
-   "name": "NeeDoh Squishmas Advent Calendar",
-   "group": "needoh",
-   "at": 1798795378
   }
  ]
 }
