@@ -1,8 +1,14 @@
 {
- "updated": 1798890303,
+ "updated": 1798892107,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0FH7PXPKK",
+   "name": "NeeDoh Groovy Glob Pink",
+   "group": "needoh",
+   "at": 1798880705
+  },
   {
    "asin": "B0GPY41JGK",
    "name": "NeeDoh Squishmas Advent Calendar",
@@ -356,12 +362,6 @@
    "name": "NeeDoh® Sparkle Squish - Ages 3 and Up - 1 Heart Per Pack",
    "group": "needoh",
    "at": 1798783812
-  },
-  {
-   "asin": "B0DR3H6G51",
-   "name": "NeeDoh Fuzz Ball Wonder Waves",
-   "group": "needoh",
-   "at": 1798782977
   }
  ]
 }
