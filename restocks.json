@@ -1,8 +1,26 @@
 {
- "updated": 1798880565,
+ "updated": 1798882368,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0HNTX3DCJ",
+   "name": "Smushers Fruit 2 Pack",
+   "group": "RMS Squishy",
+   "at": 1798870981
+  },
+  {
+   "asin": "B0HNTP8CQF",
+   "name": "ORB Curiosities Juicy Crew Smushers Fruit 2 Pack (B0HNTP8CQF)",
+   "group": "RMS Squishy",
+   "at": 1798870977
+  },
+  {
+   "asin": "B0HGX6QP85",
+   "name": "Clickeez Series 4 Color Pop 5-Pack",
+   "group": "Clickeez",
+   "at": 1798870186
+  },
   {
    "asin": "B0HGX7CQP4",
    "name": "Clickeez Series 4 Color Pop Keyboard Mega Pack",
@@ -344,24 +362,6 @@
    "name": "NeeDoh Wild Cats Fuzz Ball",
    "group": "needoh",
    "at": 1798777231
-  },
-  {
-   "asin": "B0GPY1XRKP",
-   "name": "NeeDoh Funky Frights Squish-O-Ween Countdown (B0GPY1XRKP)",
-   "group": "needoh",
-   "at": 1798776603
-  },
-  {
-   "asin": "B0H4115893",
-   "name": "Needoh Melt My Heart",
-   "group": "needoh",
-   "at": 1798775970
-  },
-  {
-   "asin": "B0H3ZTMYTP",
-   "name": "NeeDoh® Fuzzy Hugs Bears - Ages 3 and Up - 1 Bear Per Pack",
-   "group": "needoh",
-   "at": 1798774012
   }
  ]
 }
