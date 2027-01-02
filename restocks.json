@@ -1,8 +1,14 @@
 {
- "updated": 1798882368,
+ "updated": 1798884533,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0FH7NGBM4",
+   "name": "NeeDoh Groovy Glob Purple",
+   "group": "needoh",
+   "at": 1798873696
+  },
   {
    "asin": "B0HNTX3DCJ",
    "name": "Smushers Fruit 2 Pack",
@@ -356,12 +362,6 @@
    "name": "Clickeez Series 3 12 Pack (B0GD9N7J9F)",
    "group": "Clickeez",
    "at": 1798777776
-  },
-  {
-   "asin": "B0G3GKNMKP",
-   "name": "NeeDoh Wild Cats Fuzz Ball",
-   "group": "needoh",
-   "at": 1798777231
   }
  ]
 }
