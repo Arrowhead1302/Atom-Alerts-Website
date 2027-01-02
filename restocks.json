@@ -1,8 +1,14 @@
 {
- "updated": 1798900397,
+ "updated": 1798902201,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0G3GFQTFZ",
+   "name": "NeeDoh Swirl Nice Berg",
+   "group": "needoh",
+   "at": 1798890617
+  },
   {
    "asin": "B0C6XBP4CW",
    "name": "NeeDoh Gumdrop - Pack of 1",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Squeezza",
    "group": "needoh",
    "at": 1798787118
-  },
-  {
-   "asin": "B0FH7NGBM4",
-   "name": "NeeDoh Groovy Glob Purple",
-   "group": "needoh",
-   "at": 1798786990
   }
  ]
 }
