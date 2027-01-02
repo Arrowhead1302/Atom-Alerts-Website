@@ -1,8 +1,14 @@
 {
- "updated": 1798862893,
+ "updated": 1798865297,
  "delay_hours": 3,
  "tag": "atomalerts0a-20",
  "items": [
+  {
+   "asin": "B0FH7N6XQD",
+   "name": "NeeDoh Groovy Glob Green",
+   "group": "needoh",
+   "at": 1798854382
+  },
   {
    "asin": "B0FH7NGBM4",
    "name": "NeeDoh Groovy Glob Purple",
@@ -356,12 +362,6 @@
    "name": "NeeDoh Super Fuzzball",
    "group": "needoh",
    "at": 1798768521
-  },
-  {
-   "asin": "B0FH7N6XQD",
-   "name": "NeeDoh Groovy Glob Green",
-   "group": "needoh",
-   "at": 1798767659
   }
  ]
 }
